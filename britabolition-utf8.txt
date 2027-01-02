@@ -1,4 +1,3 @@
------File: 001.png---------------------------------------------------------
 
 
 
@@ -75,7 +74,6 @@ Epic."--<i>Church Quarterly Review.</i>
 <sc>Glasgow</sc>: JACKSON, WYLIE AND CO.
 <i>Publishers to the University.</i>
 */
------File: 002.png---------------------------------------------------------
 
 
 
@@ -85,8 +83,6 @@ BRITISH SLAVERY
 AND ITS ABOLITION
 1823-1838
 */
------File: 003.png---------------------------------------------------------
------File: 004.png---------------------------------------------------------
 
 
 
@@ -109,13 +105,11 @@ NEW YORK, TORONTO
 BOMBAY, CALCUTTA AND MADRAS
 1926
 */
------File: 005.png---------------------------------------------------------
 
 
 
 
 <i>Made in Great Britain.</i>
------File: 006.png---------------------------------------------------------
 
 
 
@@ -153,7 +147,6 @@ three years ago, and has since been enlarged and
 almost wholly re-written. One result of this revision has
 been the introduction of foreign systems, and especially
 the Spanish system, as a standard of comparison.
------File: 007.png---------------------------------------------------------
 
 In tracing the movement which always aimed at
 abolition, but the immediate object of which was at
@@ -188,7 +181,6 @@ thanks.
 <sc>Edinburgh</sc>,
 <i>September 1926</i>.
 */
------File: 008.png---------------------------------------------------------
 
 
 
@@ -236,9 +228,6 @@ Proprietors in Jamaica; resident and non-resident      56
 Character of the white population      58
 Effects of the abolition of the slave trade      60
 Management of a sugar estate; the slaves      61
-*/
------File: 009.png---------------------------------------------------------
-/*
 The manufacture of sugar; night work      63
 Duration of labour; Sunday markets      65
 Degree of exertion      67
@@ -285,9 +274,6 @@ Jamaica defiant; Evidence Bill rejected, 1825      159
 Resistance in Barbados; consolidated slave law      161
 Concessions in the smaller islands; Tobago      164
 Government called upon to enforce the reforms      165
-*/
------File: 010.png---------------------------------------------------------
-/*
 Canning's new method, 1826      166
 Jamaica slave trials debated in Parliament      166
 Resolutions of 1823 confirmed by the Lords      168
@@ -335,9 +321,6 @@ Gift of twenty millions for the slave-owners      237
 The resolutions amended and passed      239
 Slavery Abolition Act      240
 A good bargain for the planters      242
-*/
------File: 011.png---------------------------------------------------------
-/*
 
 
 CHAPTER IV
@@ -389,7 +372,6 @@ Exorbitant rents      308
 The Assembly refuses to do business      311
 Sir Lionel's feud with the planters; recalled, 1839      313
 */
------File: 012.png---------------------------------------------------------
 
 
 
@@ -429,7 +411,6 @@ recruited from Africa and devoted exclusively to the
 cultivation of tropical plants, was lauded by a writer of
 1745 as "the great pillar and support of the British
 plantation trade," because it enriched the mother country
------File: 013.png---------------------------------------------------------
 without exposing it to the drain of emigration or the
 stress of competition, and was the means of maintaining
 a large portion of the mercantile marine.[1] In the
@@ -478,7 +459,6 @@ Review</i> (1809), xiii. 404.]
 ii. 333, 339, 549, 571, 574.]
 
 An equivalent was indeed allowed for these restraints,
------File: 014.png---------------------------------------------------------
 protection under this system being the reward of subjection;
 but it was more specious than solid. British
 plantation sugar had a monopoly of the home market;
@@ -508,7 +488,6 @@ those who engaged in the "West Indian lottery" not
 one in fifty drew a prize. Hurricanes, floods, droughts,
 conflagrations, insects, and epidemics upset the best laid
 plans[7]; and the quality of sugar varied greatly, not only
------File: 015.png---------------------------------------------------------
 with the fertility of the soil, which was said to range in
 value from £5 to £150, but with the degree of care and
 skill in its manufacture. We are told indeed that under
@@ -534,7 +513,6 @@ both interest and commission, of 12 to 20 per cent.[10]
 imaginable to their creditors."[11] It frequently happened
 that, when a stage of cultivation had been reached which
 promised large returns, the merchant, on the pretext of
------File: 016.png---------------------------------------------------------
 some emergency, called up his loan and, by forcing the
 property into the market when still undeveloped, secured
 it for himself at a low price; or the planter was unskilful
@@ -610,7 +588,6 @@ serious rivals were the French. Martinique and
 Guadeloupe, their oldest islands, came into their possession
 in 1635, some ten years after Sir Thomas Warner
 had occupied Barbados;[15] they acquired Grenada about
------File: 017.png---------------------------------------------------------
 the time of Cromwell's conquest of Jamaica in 1655;
 and their settlement in western Santo Domingo was
 recognised by Spain at the Peace of Ryswick in 1697.
@@ -657,7 +634,6 @@ trade of New England; but neither the Molasses Act of
 1733 nor the acquisition by Great Britain of new islands
 in 1763 had any effect in crippling the sugar trade of
 France. It expanded on all sides, but nowhere so rapidly
------File: 018.png---------------------------------------------------------
 as in St. Domingue,[19] which became "the garden of the
 West Indies," and the richest sugar colony in the world.
 In the short space of ten years, 1782-1792, the number
@@ -703,7 +679,6 @@ exhausts the soil. The smaller British islands
 having reached this stage, their planters had no new land
 to exploit. In Jamaica the best, or at least the most
 accessible, lands were fully occupied; and, as compared
------File: 019.png---------------------------------------------------------
 with this island, St. Domingue was not only much more
 fertile but derived "prodigious benefit" from a system
 of irrigation which was rarely practicable in our colonies.
@@ -748,7 +723,6 @@ Europeans in the colony and about 24,000 free people
 of colour; but the slave population had increased to
 nearly half a million; and all these three classes, but
 especially the last, had reason to welcome the French
------File: 020.png---------------------------------------------------------
 Revolution with its gospel of the Rights of Man. First
 the planters rose against the Royalist Government; then
 the coloured people, when the Assembly at Paris had
@@ -783,7 +757,6 @@ been confined to the British dominions, it might not have
 overshot the mark; but Cuba had entered the lists as a
 sugar producer since 1789, when its ports were opened
 to the foreign slave trade; and in 1805 its exportation
------File: 021.png---------------------------------------------------------
 equalled that of St. Domingue before the French
 Revolution.[32] Moreover, the Americans were importing
 the colonial produce of our enemies, France, Spain, and
@@ -836,7 +809,6 @@ in reference to the distress then prevalent in the island
 that "a faithful detail would have the character of a
 frightful caricature." Three years later, they declared
 that about a fourth of the sugar estates had been either
------File: 022.png---------------------------------------------------------
 abandoned or compulsorily sold; and in 1813 a prominent
 West Indian remarked that during the previous twenty
 years there were few sugar estates which had not changed
@@ -879,7 +851,6 @@ gave it up.[37]
 [Footnote 37: <i>Report of Commons' Committee</i>, especially p. 41.]
 
 The cloud of "perennial ruin" which encompassed
------File: 023.png---------------------------------------------------------
 the British sugar industry was intensified by the slave
 trade, the destructive character of which had become
 apparent to some even of the planters. The purchase of
@@ -917,7 +888,6 @@ onslaught in a confined space proved so terrifying to its
 victims that they had been known to jump overboard;
 and it became more usual to land the slaves and expose
 them in a yard. The "refuse," consisting of the old and
------File: 024.png---------------------------------------------------------
 unfit, were put up to auction or allowed to die in the
 streets. Sometimes, of course, the planter was fortunate
 enough to get good value for his money; but in that
@@ -957,7 +927,6 @@ particularly as he was encouraged to purchase on a credit
 of twelve or eighteen months; and the "scramble" bore
 witness to the urgency of his needs. Long declared in
 1774 that the buying of slaves was "the most chargeable
------File: 025.png---------------------------------------------------------
 article" on estates, and that the debts incurred to make
 "these inconsiderate purchases" were mainly responsible
 for financial distress; and he even suggested that the
@@ -1000,7 +969,6 @@ pretenders of the day to religion." They pointed out
 that, when Queen Elizabeth permitted her subjects to
 engage in the slave trade, and "personally took a share
 in it," no English transatlantic settlement had yet been
------File: 026.png---------------------------------------------------------
 formed; and they showed that the colonial legislatures
 had more than once tried to check excessive and indiscriminate
 importation. South Carolina did so in 1760;
@@ -1038,7 +1006,6 @@ resource were cut off, they would rise in the social as
 well as in the numerical scale; and he looked forward to
 a time, however distant, when the abolition of the slave
 trade would be followed by the abolition of slavery.[42]
------File: 027.png---------------------------------------------------------
 It was no part of his policy to complicate the former
 question by anticipating the latter; but tactics more
 comprehensive, though at the same time more dilatory
@@ -1073,7 +1040,6 @@ read. In the West Indies the Attorney-General of each
 colony was to be appointed Protector of the Negroes;
 he was to be assisted by local inspectors; and a record
 of his proceedings was to be transmitted by the Governor
------File: 028.png---------------------------------------------------------
 to the Secretary of State. Districts were to be formed,
 each with a church and school. Negroes were to be
 secured in the possession of their property and as fully
@@ -1119,7 +1085,6 @@ planters was essential; and that this would be obtained
 if free labour increased in proportion as slave labour
 diminished. When Burke's pamphlet appeared, the
 House of Commons, going with Dundas and against
------File: 029.png---------------------------------------------------------
 Wilberforce, had just declared in favour of gradual as
 opposed to immediate abolition; and Dundas in supporting
 his motion had proposed that every negro born
@@ -1160,7 +1125,6 @@ remote; but he thought that the colonial Assemblies
 might do much to raise the social condition of the slaves;
 and he moved and carried an address to the Crown that
 they should be advised to lead up to an abolition of the
------File: 030.png---------------------------------------------------------
 slave trade by taking measures to arrest depopulation,
 to promote the moral and religious improvement of the
 negroes, and to secure to them "the certain, immediate
@@ -1194,7 +1158,6 @@ the General Council of the Leeward Islands were urged
 to aim at a cessation of the slave trade, in accordance
 with the wish of Parliament "to see whether it can be
 gradually accomplished by natural means," they replied
------File: 031.png---------------------------------------------------------
 that "the West Indies never could have been nor ever
 can be cultivated to effect without the right, of which
 we trust no power shall endeavour to deprive us, of
@@ -1238,7 +1201,6 @@ were offered to informers and captors.[48] But slaves
 could now be bought cheap in Africa owing to reduced
 demand and sold dear in the West Indies owing to
 diminished supply; and the smuggler made a large
------File: 032.png---------------------------------------------------------
 profit if he succeeded in only one venture out of three.
 More than half the trade had been in British hands;
 and throughout great part of north-west Africa it ceased
@@ -1272,7 +1234,6 @@ implements." It was estimated that the net profit on
 this venture, had it succeeded, would have been £60,000.
 Pecuniary penalties were obviously inadequate to extirpate
 a branch of commerce in which such prizes could
------File: 033.png---------------------------------------------------------
 be won. In 1811 slave trading was made felony,
 punishable with transportation, for British subjects
 anywhere and--within the British dominions--for
@@ -1323,7 +1284,6 @@ were restored.[51]
 
 In November 1814 the Congress of Vienna recorded
 its condemnation of the slave trade,[52] and the intentions
------File: 034.png---------------------------------------------------------
 of France were soon nullified; for Napoleon on his
 return from Elba in the following March sought to
 propitiate British opinion by prohibiting the traffic;
@@ -1357,7 +1317,6 @@ were brought to Cuba in two months. In the thirty
 years which succeeded our abolition of the slave trade
 in 1807, Great Britain was supposed to have spent
 nearly £10,000,000 in trying to put down the traffic;
------File: 035.png---------------------------------------------------------
 and about the end of that period the Cuban importation
 amounted to over 20,000 a year.[53]
 
@@ -1406,7 +1365,6 @@ Unfortunately there was one of our colonies in which
 the French found ample material for recrimination when
 they sought to silence our complaints. The island of
 Mauritius had surrendered to a British expedition in
------File: 036.png---------------------------------------------------------
 1810 and was ceded by France at the Peace of 1814.
 The Governor, Sir Robert Farquhar, reported to the
 Colonial Office in 1811 that negro labour was deficient
@@ -1446,7 +1404,6 @@ British manufactures being much cheaper and more
 plentiful than Spanish, there was a large contraband
 trade between the two islands. It was so popular in
 Jamaica that the authorities did not venture to interfere;
------File: 037.png---------------------------------------------------------
 and there was nothing to prevent a smuggler bringing
 back a few slaves, whom he could easily disguise as members
 of his crew. The likelihood of such dealings was
@@ -1489,7 +1446,6 @@ Nevis, Tortola or the Virgin Islands, the Bahamas, and the Bermudas.
 Honduras was administered by a Superintendent, holding office under
 the Governor of Jamaica in his military capacity as Captain-General.
 See <i>Journals of the Commons</i>, June 12, 1827.]
------File: 038.png---------------------------------------------------------
 
 An injunction was thus laid on the colonies with
 which during the next three years they all in some
@@ -1533,7 +1489,6 @@ would have been a more suitable word in this connexion
 than "belief." The planters lived in constant fear of
 revolt; and any proposal from outside to alleviate the
 condition of the slaves, no matter how harmless in itself,
------File: 039.png---------------------------------------------------------
 was regarded as breaking the spell of subjection. When
 Dolben's Bill of 1788 to prevent the overcrowding of
 slave-ships was before the House of Lords, the Duke of
@@ -1571,7 +1526,6 @@ ought to abstain from meddling further with slavery,
 lest their intentions should be misrepresented in the
 West Indies. Bryan Edwards rebuked his fellow
 planters for the "glaring absurdity" of this plea. "If,
------File: 040.png---------------------------------------------------------
 in deference to this new tropical principle, nothing is to
 be uttered or written but that of which the sense is
 incapable of being perverted by designing men, the pen
@@ -1611,7 +1565,6 @@ on the sugar of Bengal; and in 1822 they were allowed
 to trade with all European ports and with foreign
 countries and colonies in the New World.[61] Ever since
 the destruction of St. Domingue in 1791 the East Indians
------File: 041.png---------------------------------------------------------
 had been endeavouring with little success to increase
 their output of sugar; and they had protested against
 the 10<i>s.</i> duty when it was introduced in 1813. They
@@ -1645,7 +1598,6 @@ cheaply from other countries in exchange for our manufactures;
 but a system so long established could not be overturned
 without ruining those who had staked their capital
 on its permanence; and this plea was endorsed by
------File: 042.png---------------------------------------------------------
 Brougham, who said that, if the duty in question was
 repealed, "we should very speedily see the whole of the
 West Indian Archipelago laid waste."
@@ -1687,7 +1639,6 @@ be encouraged to grow sugar as a means of obtaining
 more of their wares. But Huskisson pointed out that
 the cotton we manufactured was grown--"every ounce
 of it"--by slaves in the United States and Brazil, and
------File: 043.png---------------------------------------------------------
 that it was mainly our demand for cotton that kept up
 the Brazilian slave trade. The East Indians had, however,
 other grounds for the altruism they professed.
@@ -1716,7 +1667,6 @@ fiscal controversy between the East and West Indians;
 but we are committed to a study of British slavery as
 well as of the movement for its abolition, and must now
 address ourselves to this part of our task.
------File: 044.png---------------------------------------------------------
 
 
 
@@ -1756,7 +1706,6 @@ own and other colonies.
 
 [Footnote 66: Professor Bassett, <i>John Hopkins University Studies in History and
 Political Science</i>, series xvii.]
------File: 045.png---------------------------------------------------------
 
 Spanish slavery in the West Indies was a century older
 and lasted considerably longer than that of any other
@@ -1797,7 +1746,6 @@ importation of 4000 blacks.
 [Footnote 67: Madden, <i>The Island of Cuba</i>, 1849, p. 19.]
 
 [Footnote 68: Prescott, <i>History of Mexico</i>, 1843, i. 198, 342.]
------File: 046.png---------------------------------------------------------
 
 It is probable that the negroes were at first treated
 little better than the Indians, for Las Casas lived to
@@ -1837,7 +1785,6 @@ was inculcated as a pious duty, except that, if old or
 infirm, they must be provided for by their masters; but
 the slave could obtain his liberty or make himself <i>coartado</i>
 by purchase; and in both cases the transaction could, if
------File: 047.png---------------------------------------------------------
 necessary, be managed for him by the local magistrate
 who acted as Protector of the Slaves. If the slave could
 not prevail upon his master to accept the sum offered for
@@ -1876,7 +1823,6 @@ considerable, though less ample, facilities were accorded
 to the field workers. They were entitled by law to allotments
 on which they grew provisions and reared pigs and
 poultry for sale; rations, more or less sufficient, were
------File: 048.png---------------------------------------------------------
 supplied by the owner; and they had 134 days in the
 year at their own disposal--one day a week for cultivating
 their grounds, and Sundays and thirty Church
@@ -1914,7 +1860,6 @@ curious as to how the gains were made on which he levied
 toll. Too often, it is said, he connived at theft and
 prostitution.[69] But the Spaniards were prepared to take
 such risks for the sake of mitigating and minimising what
------File: 049.png---------------------------------------------------------
 they regarded as a necessary evil. In the Cuban market
 freedom was the only commodity which could be bought
 untaxed; every negro against whom no one had proved
@@ -1961,7 +1906,6 @@ runaway slave. If the immigrant had been manumitted
 and could produce his papers, he was safe, for the law
 was justly, though strictly, administered; but great was
 his danger if he had been born of free parents in another
------File: 050.png---------------------------------------------------------
 colony. Not only was the existence of slavery assumed,
 but the liberation of its victims was discouraged. In
 Demerara no slave could be set free without consent of
@@ -1988,7 +1932,6 @@ of slaves," and it contained the extraordinary provision
 that any slave who had been released from service
 by his master, but not formally enfranchised, should be
 "publicly sold at vendue."[73] The result of all this was
------File: 051.png---------------------------------------------------------
 that the British free coloured population was not only
 extremely small but, as we shall see, subjected to almost
 every imaginable social, civil and even professional disqualification.
@@ -2047,7 +1990,6 @@ status which they could assert either personally or through
 a guardian. "In the contemplation of law," wrote
 Wilberforce, "they are not persons but mere chattels;"[76]
 and it is hardly an exception to this statement that in all
------File: 052.png---------------------------------------------------------
 the colonies, but quite recently in some, the murder of a
 slave had been made a capital crime; for in England
 people could still be put to death for maliciously killing
@@ -2079,7 +2021,6 @@ families of their slaves to be sold and dispersed for debt.
 British slaves could not be legally married, and they
 knew that the religious unions pressed upon them by the
 missionaries might at any moment be dissolved. Jamaica
------File: 053.png---------------------------------------------------------
 had one clergyman who really devoted himself to the
 negroes, and amongst them in his parish during the five
 years 1821-1825 there were 1085 marriages; but in nine
@@ -2131,7 +2072,6 @@ negroes;[82] and shortly afterwards thirty-three of them
 mutinied and in an hour had killed or wounded nineteen
 whites. The desire of his fellow-planters to obtain
 members of "this detestable race" was unaccountable to
------File: 054.png---------------------------------------------------------
 Long. "Nature does not instruct the farmer to yoke
 tigers in his team or to plough with hyenas."[83]
 
@@ -2175,9 +2115,8 @@ a monopoly of the colonial trade, was aimed at
 Barbados as well as at Holland. The Act was renewed
 on purely national grounds after the Restoration; but
 "the mother of all the sugar colonies" continued to
-flourish, and Charles II is said to have conferred baronet-*
------File: 055.png---------------------------------------------------------
-*cies on thirteen of its planters whose incomes ranged
+flourish, and Charles II is said to have conferred baronetcies
+on thirteen of its planters whose incomes ranged
 from £1000 to £10,000 a year. Fortunes made in sugar
 attracted many new settlers; but it soon appeared that
 the development of this industry, however it might enrich
@@ -2215,7 +2154,6 @@ this island continued to increase till peace was made
 with the Maroons[85] in 1738, for the requirement that
 proprietors should maintain a certain proportion of
 white servants was "then very religiously complied
------File: 056.png---------------------------------------------------------
 with." Thenceforth it could be disregarded at no
 greater risk than that of an inadequate fine; but this
 was not the only cause of depopulation; for estates
@@ -2261,7 +2199,6 @@ comedians and musicians.[87]
 
 [Footnote 87: Malouet, <i>Mémoires sur l'Administration des Colonies</i>, 1802, iii. 5;
 Burke, ii. 143.]
------File: 057.png---------------------------------------------------------
 
 Returning now to the Spanish colonies, we are
 confronted with a process almost the reverse of that
@@ -2298,7 +2235,6 @@ for fraudulent debtors and stealers of slaves, and where
 no redress or justice can be had,"[90] and, when it became
 a British possession in 1802, was spoken of generally as
 "uncultivated." In Cuba, the largest and all but the
------File: 058.png---------------------------------------------------------
 richest of the Antilles, tobacco and sugar were indeed
 grown to some purpose; but here too in 1730 there were
 "infinite numbers of cattle," and the colonists were
@@ -2349,7 +2285,6 @@ They were numerous enough for the small demand, but
 far too few to be formidable, being vastly outnumbered
 by the total free population, and even to a considerable
 extent by the whites alone. In Cuba in 1817 there were
------File: 059.png---------------------------------------------------------
 240,000 whites and not quite 200,000 slaves. In Porto
 Rico in 1820 there were 102,000 whites and 21,000 slaves.
 In these two islands the Europeans were at least six times
@@ -2395,7 +2330,6 @@ We have seen that Spain's abolition of the slave trade
 in 1820 was merely nominal, and in fact down to about
 1840 her share in it actually increased. All the provisions
 devised for the relief and protection of the slaves
------File: 060.png---------------------------------------------------------
 must have been withheld from those who were illegally
 imported. No attempt indeed was made to distinguish
 between the two classes of field-slaves; and extracts
@@ -2435,7 +2369,6 @@ France established herself in the West Indies just at
 the time when her monarchy was being made absolute
 by Richelieu; and it might have been supposed that
 under a despotic and Catholic government her system of
------File: 061.png---------------------------------------------------------
 slavery would develop in the same way as that of Spain.
 Louis XIV may have had some such idea when in 1685
 he promulgated his famous but useless <i>Code Noir</i>.
@@ -2470,7 +2403,6 @@ hours' rest; certain allowances of food and clothing
 were to be distributed by the master, who could not
 release himself from this obligation by allowing them to
 raise their own food;[101] if ill-used, they might complain
------File: 062.png---------------------------------------------------------
 to a magistrate; and manumission was so far encouraged
 that it could be granted by a minor without consulting
 his relatives or guardians.
@@ -2512,7 +2444,6 @@ expense of their illness, sometimes sent them "sous le
 faux prétexte de correction."[103] Such miscreants were to
 be found more or less in every slave colony, and too often,
 as in this case, they could not be called to account.
------File: 063.png---------------------------------------------------------
 Malouet maintained that French slavery, though not so
 mild as Spanish, was far milder than British, and that
 almost all the rich planters treated their slaves better than
@@ -2558,7 +2489,6 @@ seul maître des habitans et des habitations."[104]
 [Footnote 104: Malouet, iii. 115; iv. 116, 346; v. 78.]
 
 French slavery was no doubt at its worst in St.
------File: 064.png---------------------------------------------------------
 Domingue; and it is difficult to say whether the system
 as a whole was or was not exceptionally severe. The
 colonists of Guadeloupe and Martinique were in some
@@ -2590,7 +2520,6 @@ had the sense and humanity to import a larger proportion
 of females than the British; but they were equally
 indifferent to the marriage of their slaves; and the
 mortality amongst the latter was higher both at sea and
------File: 065.png---------------------------------------------------------
 on the plantations. After 1818 the illicit slave trade
 must have greatly depressed their condition; and one is
 not surprised to find that no record, religious or civil,
@@ -2643,7 +2572,6 @@ The few small islands possessed by the Dutch flourished
 mainly as centres of contraband trade; but in Guiana
 they had a large and extraordinarily fertile domain which
 was almost a replica of their own country in Europe,
------File: 066.png---------------------------------------------------------
 being flat, intersected by rivers and canals, and protected
 from the sea by dykes. Here they grew sugar, cotton,
 and tobacco, and practised slavery after a fashion which
@@ -2681,7 +2609,6 @@ and in almost the same words was made by Dr. Pinckard
 during the British occupation of Demerara in 1796. The
 wanton killing of slaves was said to be quite common, the
 evidence of their fellows not being available against
------File: 067.png---------------------------------------------------------
 whites;[108] slaves unfit for work were frequently despatched
 under cover of accident or by semi-starvation; and a
 French traveller wrote thus: "Il n'y a point de bête de
@@ -2725,7 +2652,6 @@ estates and lived on them made much the best slave-owners;
 and there were still resident in Jamaica some
 descendants of the original planters. These men were
 often connected by kinship as well as sympathy, their
------File: 068.png---------------------------------------------------------
 families in the dearth of suitable matches having frequently
 intermarried; their spirit was territorial rather
 than commercial or speculative; and the negroes who
@@ -2756,7 +2682,6 @@ Europe. About the middle of the eighteenth century,
 when the Crown had disallowed an Act imposing a
 differential tax on absentees, the Jamaica Assembly
 declared "that it has of late years been so much the
------File: 069.png---------------------------------------------------------
 custom for the proprietors of estates in the island to
 emigrate from thence to Europe that it is left almost
 destitute of proper persons to supply the exigence of the
@@ -2800,7 +2725,6 @@ Englishmen and held together in the same clannish spirit
 which had made them at one time so unpopular in London.
 Nearly every third person was said to be either a Scotsman
 or of Scottish descent.[112] "To say the truth, they are so
------File: 070.png---------------------------------------------------------
 clever and prudent in general as, by an obliging behaviour,
 good sense and zealous services, to gain esteem and make
 their way through every obstacle." Relations with
@@ -2852,7 +2776,6 @@ Gardner, p. 376.]
 
 The sugar boom and its sudden collapse in the last
 years of the eighteenth century can hardly have improved
------File: 071.png---------------------------------------------------------
 the moral atmosphere of Jamaica; but one source of
 speculation, the most ruinous and the most demoralising,
 was cut off when the slave trade was abolished in 1807.
@@ -2896,7 +2819,6 @@ of about five-eighths.--Commons' <i>Report on Slavery</i>, 1832, Appendix.
 Allowance must be made for manumitted slaves--probably about 5000.]
 
 The plantations on a sugar estate usually occupied
------File: 072.png---------------------------------------------------------
 only about a third of its area, the remainder being reserved
 for timber and pasture. The proprietor was of course in
 charge when he happened to be resident; but in most
@@ -2938,7 +2860,6 @@ age to endure severe labour" and "brigaded by its
 chief field officer, the head driver." This officer carried
 as an emblem of his authority a "polished staff or wand
 with prongy crooks," and also for more practical purposes
------File: 073.png---------------------------------------------------------
 a short-handled whip, flung over his shoulder or wound
 round his neck. The second gang comprised men and
 women over fifty, and boys and girls from twelve to
@@ -2980,7 +2901,6 @@ the plantations, there was a mobile corps of mercenaries
 known as jobbers. A planter who wished to relieve or
 supplement his own negroes could obtain a squad of
 these labourers, who were mostly the property of the
------File: 074.png---------------------------------------------------------
 contractor, but some of whom had usually been borrowed.
 They had to endure not only the hardest and most disagreeable
 work, but long journeys and indifferent shelter,
@@ -3021,7 +2941,6 @@ suspended from seven o'clock on Saturday evening to
 five on Monday morning; but, with this exception, in
 the factory, where about twenty-five men and women
 were employed, it was carried on continuously by
------File: 075.png---------------------------------------------------------
 "spells" or shifts working all day and either part of the
 night or the whole of every second or third night. So
 rapid was the motion of the mill, and so rapid also the
@@ -3064,7 +2983,6 @@ Meet</i>, 1922, p. 226.]
 
 The process of sugar-making would have been arduous
 enough even if it had been prosecuted only during the
------File: 076.png---------------------------------------------------------
 day; but the exaction of night-work greatly intensified
 its hardships and was denounced by Dallas, himself a
 planter, as a flagrant abuse "which avarice cannot be
@@ -3106,7 +3024,6 @@ crop"--that is, during about two-thirds of the year.
 The planter in Jamaica was forbidden by law to work
 his negroes before five in the morning and after seven in
 the evening. With half-an-hour for breakfast and two
------File: 077.png---------------------------------------------------------
 hours at noon for dinner, this made a working day of
 eleven and a half hours; but the actual seems to have
 been rather less than the legal maximum. In Demerara
@@ -3137,7 +3054,6 @@ seldom possible during crop, he had to undertake two
 long walks, first in the early morning to his allotment,
 and then to market--in the latter case both going and
 returning with a heavy basket on his head.[129] The lack
------File: 078.png---------------------------------------------------------
 of genuine holidays, except three at Christmas[130] and one
 at New Year, Easter, and Whitsuntide, was probably a
 greater hardship than even the long duration of toil;
@@ -3188,9 +3104,8 @@ might be merry and talkative or accompany every stroke
 of the hoe "with the chorus of contentment";[133] and
 whether or not they lacked "the fatigue which renders
 sweet the slumbers of the English labourer,"[134] they had
-sufficient energy when released from toil to amuse them-*
------File: 079.png---------------------------------------------------------
-*selves strenuously and to dispense with more than six
+sufficient energy when released from toil to amuse themselves
+strenuously and to dispense with more than six
 hours' sleep. They were fond of roaming from one
 plantation to another, and especially of dancing, and
 were said to "undergo more fatigue, or at least more
@@ -3221,7 +3136,6 @@ planters and their opponents were indeed agreed for
 different reasons--the one wishing to show the mildness
 of slavery, the other its wastefulness--that one European
 labourer in his own climate would have done as much
------File: 080.png---------------------------------------------------------
 work in a given time as any three members of the "great
 gang." There can indeed be little doubt that the slaves
 were made to work long because it had been found
@@ -3279,7 +3193,6 @@ himself with putting in fresh plants as the old ones
 became exhausted.[141] In such districts the amount of
 holing done in a year was "almost nothing," only a
 small portion of the land being planted in order "to
------File: 081.png---------------------------------------------------------
 keep up the field." Some estates in good seasons were
 actually independent of planting, and no estate, whatever
 its situation, depended exclusively on this source.
@@ -3326,9 +3239,8 @@ as those of the "West Indian lottery." The Abolitionists
 had no difficulty in showing that he was liable to be
 overworked when there was a good market for sugar.
 In the case of free workmen high prices mean an
-increased demand for labour and a rise in its remunera-*
------File: 082.png---------------------------------------------------------
-*tion; but the slaves were not wage-earners; and, as
+increased demand for labour and a rise in its remuneration;
+but the slaves were not wage-earners; and, as
 their number could not now be increased by importation,
 an extension of sugar-planting could be obtained--unless
 jobbers were employed, as indeed they often were--only
@@ -3368,7 +3280,6 @@ and it occupied time which would otherwise have been
 given to more arduous work on the plantations. Even
 the Abolitionists admitted the <i>embonpoint</i> of the Barbadian
 slaves.[146] In general, however, the slaves were
------File: 083.png---------------------------------------------------------
 maintained either on imported provisions or on the produce
 of their grounds; and even in the former case they
 usually had gardens. The Leeward Islands, comprising
@@ -3399,7 +3310,6 @@ with vegetables, fruit, and poultry, though it must have
 been due either to the avarice or to the financial necessities
 of their masters that they had to give up to this purpose
 their only day of rest. It was not an enemy of the
------File: 084.png---------------------------------------------------------
 planters but a candid friend who said that many of them
 had a passion for money-making "insomuch that it at
 length constitutes a disease which I would denominate
@@ -3450,7 +3360,6 @@ gowns, beaver or silk hats and jewellery--even "expensive
 jewellery"--of the women. At a negro ball, which
 usually continued all night, the women sometimes changed
 their dresses thrice; and one writer was shown the printed
------File: 085.png---------------------------------------------------------
 cards which had been sent by a negro as invitations to a
 supper party. Another instance of surprising affluence
 is thus described: "The historian is in the habit of seeing
@@ -3496,9 +3405,8 @@ property; but the custom which secured to him his
 personal belongings gave him also a right to his cottage
 and to the garden in which he buried his dead. He was
 allowed to bequeath these as well as his other effects;
-and a proprietor who had to provide immediate accom-*
------File: 086.png---------------------------------------------------------
-*modation for a new gang says that he "hired some houses
+and a proprietor who had to provide immediate accommodation
+for a new gang says that he "hired some houses
 and seventeen rooms at one dollar a month for each room
 from the negroes upon my estate."[155]
 
@@ -3539,7 +3447,6 @@ and the extension of his operations in Jamaica was both
 natural and beneficial. Two-thirds of the island were
 mountainous; and the coffee-tree flourished best at an
 altitude of from 2000 to 3000 feet. Like the cocoa plant,
------File: 087.png---------------------------------------------------------
 it was usually grown under shade. Hence it did not
 require much weeding; and, being always kept low, it
 was easily pruned. Picking berries, mostly within reach,
@@ -3579,7 +3486,6 @@ berries or to steal from the previous day's supply.[157]
 [Footnote 157: Edwards, ii. 339-358; De la Beche, p. 19; Stewart, pp. 118, 119;
 Bickell, p. 23; McDonnell, <i>Negro Slavery</i>, 1824, pp. 150, 157; Turnbull,
 <i>Cuba</i>, pp. 301, 308.]
------File: 088.png---------------------------------------------------------
 
 Cotton-growing, though precarious for the planter,
 was reckoned the most healthy, or the least unhealthy,
@@ -3624,7 +3530,6 @@ Those industries were always the easiest for the slaves
 in which they were least liable to be worked collectively
 under the coercion of a driver, and consequently they
 were best off in colonies where there was little or no mass
------File: 089.png---------------------------------------------------------
 production, such as the Bahamas and especially British
 Honduras and the Bermudas. Slavery in the Bahamas
 approximated to the type which had once prevailed in
@@ -3662,7 +3567,6 @@ work together; but, though with the gangs for months
 together, it would be impossible to discover the one from
 the other, unless they were separately pointed out."
 Both classes had the same liberal allowance of salt pork,
------File: 090.png---------------------------------------------------------
 flour, sugar, rum, and tobacco; and on Saturday, which
 was at their own disposal, the slaves worked for wages.
 There were thus ample facilities for the purchase of
@@ -3702,7 +3606,6 @@ shall see, were numerous enough; but one of the most
 serious and the first to attract attention was the liability
 of slaves to be sold, apart from the estate, in payment
 of their master's debts.[161] Long described it as "by far
------File: 091.png---------------------------------------------------------
 the highest degree of cruelty annexed to their condition,"
 and showed how injuriously they were affected by being
 taken away from their homes and kindred and consigned--as
@@ -3745,7 +3648,6 @@ reputation; but, forty years later, it had fallen so far
 into disfavour with British capitalists that the sale of
 slaves for debt in Jamaica was becoming more frequent
 owing to "this door being shut against the new beginners
------File: 092.png---------------------------------------------------------
 of settlements"; and Parliament, on the ground that
 sufficient loans could not be raised at home, encouraged
 foreigners to invest in the sugar colonies by relieving the
@@ -3781,7 +3683,6 @@ raising money, we cannot but doubt whether the
 1730 and 1792 had ever been seriously entertained.[166]
 The sale of slaves for debt continued, except in Tobago,
 till slavery was abolished in 1833;[167] but on large estates
------File: 093.png---------------------------------------------------------
 it was not common and was seldom aggravated by the
 separation of families.[168]
 
@@ -3836,7 +3737,6 @@ In 1822 the Government appointed two Commissioners
 to inquire into the administration of justice
 in the West Indies; and Barbados figured, little to its
 advantage, in the first Report, which was drawn up by
------File: 094.png---------------------------------------------------------
 Mr. Dwarris, the surviving Commissioner, in 1825. The
 Chief Justice of the colony admitted that he had not
 been "bred to the profession" and was no lawyer;[171]
@@ -3867,7 +3767,6 @@ in executing the prisoner, who was suspended on the
 nearest tree unless, as often happened, the proprietor of
 the ground was present and objected. "In such case
 the miserable culprit is dragged from tree to tree, from
------File: 095.png---------------------------------------------------------
 estate to estate; and in one case of then recent occurrence
 the constable was at last forced to throw the exhausted
 sufferer off the town bridge, securing the rope
@@ -3919,7 +3818,6 @@ from giving more than ten lashes. Ten accordingly
 were given, but, after a short interval, were followed by
 more. It was then enacted that only ten lashes should
 be given for the same offence, and this was met by
------File: 096.png---------------------------------------------------------
 punishing for one offence and then alleging another.
 Hence another Act that only ten lashes should be given
 on the same day, which also failed, because the severity
@@ -3961,7 +3859,6 @@ the reality."[176]
 [Footnote 175: Bridges, <i>A Voice from Jamaica</i>, p. 20.]
 
 [Footnote 176: Stewart, p. 226.]
------File: 097.png---------------------------------------------------------
 
 In Jamaica the justices and vestry of each parish
 were constituted a Council of Protection for the negroes,
@@ -4004,7 +3901,6 @@ liability to punishment. They were "generally sad
 thieves." Their depredations were a greater trial to the
 decrepit watchmen than those of rats or cattle; thousands
 of mules and oxen were lost every year in Jamaica owing
------File: 098.png---------------------------------------------------------
 to the dishonesty of their keepers;[179] and the pilfering
 of sugar during harvest, apart from the legitimate consumption,
 was estimated at fully a tenth of the crop.[180]
@@ -4052,7 +3948,6 @@ One may safely assume that owners and overseers
 did not behave too well under this perpetual provocation--that,
 whatever kindness and patience may have been
 shown, there was also harshness and brutality; but it is
------File: 099.png---------------------------------------------------------
 difficult to say in what proportion these qualities were
 combined in the average planter. Slave-ships and sugar-*plantations
 were long regarded in Britain as the mainstay
@@ -4087,7 +3982,6 @@ for detecting, exposing, and punishing them, how
 much more, in the absence of such facilities, were they
 likely to occur in the West Indies? Moreover in England
 there was no disposition to shield or extenuate such
------File: 100.png---------------------------------------------------------
 crimes, whereas in the colonies, though a cruel slave-owner
 might be looked at askance or even shunned by
 his neighbours, it was considered prejudicial to discipline
@@ -4140,7 +4034,6 @@ much and careful observation," wrote Dr. Pinckard in
 1796, "I am authorised to remark that the planters in
 general are humane and merciful."[193] We have also the
 striking, if not paradoxical, fact that the slavery of the
------File: 101.png---------------------------------------------------------
 negroes, hard and degrading as it was, had not injured
 but improved their intellectual and physical condition.
 Captain Elliot was familiar with the west coast of Africa
@@ -4185,7 +4078,6 @@ some of the meliorating measures which were to be
 proposed, half a century later, by the British Government.[197]
 The slave-owners had not the good sense to
 adopt his suggestions; but there is some evidence that
------File: 102.png---------------------------------------------------------
 they shared his kindly, though contemptuous, spirit.
 No importance need be attached to the fact that in
 every colony there were slaves--and many of them--who
@@ -4228,7 +4120,6 @@ humanity of the planters, we have to ask ourselves why
 it was that they did not remove the blemishes which
 disfigured their system of management. In regard to
 the duration of toil, they probably reflected that the
------File: 103.png---------------------------------------------------------
 hours of work in Britain, where labour was much more
 efficient, were almost as long, and as to night work, it
 was always represented as unavoidable. But how is one
@@ -4271,7 +4162,6 @@ its discipline, which consisted mainly in the use of the
 whip both as a stimulus to labour and as a punishment.
 The negro driver was not only empowered to "touch
 up" the members of his gang, but for such offences as
------File: 104.png---------------------------------------------------------
 coming late to work or persistent idleness could inflict as
 many as ten lashes; and one does not need to be told
 that such a power in such hands was often grossly abused.
@@ -4313,7 +4203,6 @@ neighbours.--<i>Quarterly Review</i> (1823), xxix. 489.]
 Flogging was authorised by the criminal law of England;[206]
 but the punishment could, of course, be inflicted
 only after trial and conviction. It was practised with
------File: 105.png---------------------------------------------------------
 far greater severity in the army and navy than on sugar-plantations;
 but soldiers could be flogged only on the
 sentence of a court-martial; and, though the captain
@@ -4342,7 +4231,6 @@ of the parts" which rendered "its further application
 of little avail."[209] If the planters had been careful
 of their reputation at home, they would have restrained
 the cracking as well as the infliction of the whip; but
------File: 106.png---------------------------------------------------------
 it was frequently used in this way, not only to accelerate
 man and beast, but even, in preference to bells or conch
 shells, to summon the negroes to their work; and
@@ -4395,7 +4283,6 @@ with some one of the gang, among whom as
 many jokes are passed ... and as much noisy mirth
 prevails as in a field of labourers in the mother country;
 generally, indeed, much more."[213] Again, the average
------File: 107.png---------------------------------------------------------
 negro, who dreaded being debarred from his evening
 amusements, preferred flogging to imprisonment[214]--a fact
 which seems to show that the floggings, as one would
@@ -4450,7 +4337,6 @@ three years he caused at least sixty men, women, and
 children to be flogged or otherwise tortured to death.
 In 1811 he was tried and convicted on the first of several
 charges; but the jury recommended him to mercy; and
------File: 108.png---------------------------------------------------------
 so great was the indignation aroused by the execution
 of a white man for the murder of his own slave that the
 Governor thought it necessary to proclaim martial law,
@@ -4485,7 +4371,6 @@ acquitted. The question whether the lord of a plantation
 had a divine right to govern or misgovern his black
 subjects was hotly debated in Nevis; but Huggins
 was a duellist and a marksman and nobody could
------File: 109.png---------------------------------------------------------
 meddle with him without being prepared to receive a
 challenge.[218]
 
@@ -4531,7 +4416,6 @@ the accused, made a great sensation. One of the colonial
 clergymen at this period was the Rev. R. W. Bridges,
 who had endeared himself to the planters by publishing
 a pamphlet in reply to Wilberforce; and on May 11,
------File: 110.png---------------------------------------------------------
 1829, the magistrates of St. Ann's parish assembled in
 a so-called Council of Protection[220] to hear a complaint
 brought against their rector by his cook, Kitty Hylton.
@@ -4573,7 +4457,6 @@ journal of "wonder-working Lewis," as Byron called
 him, the author of romances, plays, and poems which,
 though now forgotten, had a great vogue in their day.
 His reputation had been established by "The Monk,"
------File: 111.png---------------------------------------------------------
 which appeared when he was no more than twenty years
 of age. On the death of his father in 1812 Lewis had
 inherited two large estates--Cornwall and Hordley--in
@@ -4609,7 +4492,6 @@ grew provisions both for their own support and for sale.
 They appeared to be healthy and contented, addressed
 their owner with much more familiarity than would
 have been used by an English farmer to his squire, and
------File: 112.png---------------------------------------------------------
 performed their tasks in so gay and unconcerned a fashion
 that "I can hardly persuade myself that it is really
 work they are about."
@@ -4652,7 +4534,6 @@ of their number who not only went to the West Indies
 for this purpose, but returned, after a brief interval, to
 see that his regulations were observed. He stayed only
 a year and five months in England; and in January
------File: 113.png---------------------------------------------------------
 1818, after a long and perilous voyage, he was again on
 the Cornwall estate. To his great relief he found that
 not one of the negroes had even an imaginary grievance.
@@ -4692,7 +4573,6 @@ but those absentee proprietors--many of them nobles
 and wealthy commoners--who held their estates by
 inheritance, and not by purchase or mortgage, were the
 best of their class, and so, it may be assumed, were the
------File: 114.png---------------------------------------------------------
 agents they employed.[224] The estate now to be mentioned
 is that of Halse Hall, one of the oldest in Jamaica, dating
 from the reign of Charles II and belonging to Sir Henry
@@ -4735,7 +4615,6 @@ indictment of slavery have now been reviewed; but
 a charge remains to be considered which they regarded
 as putting the seal of confirmation on all the rest. There
 still continued to be more deaths amongst the slaves
------File: 115.png---------------------------------------------------------
 than births; and, whilst in a modern civilised state
 such a phenomenon would be ascribed to a high standard
 of comfort, it was attributed in this case to the enforcement
@@ -4778,7 +4657,6 @@ There were thus causes conducing to lower the birthrate
 and others to raise the death-rate; and the sugar
 industry must be included amongst the latter. A table
 was compiled by the Abolitionists showing how the
------File: 116.png---------------------------------------------------------
 increase or decrease of population in each colony from
 1818 to 1824 was affected by the amount of sugar exported
 in proportion to the total number of slaves. It
@@ -4821,7 +4699,6 @@ cheaper labour of India in the production of cotton
 owing to the tedious process required to separate the
 fibre from the seed. The statesman who negotiated a
 commercial treaty with Great Britain in 1794 was not
------File: 117.png---------------------------------------------------------
 even aware that his country exported cotton; and a
 few years earlier eight bags of American cotton had
 been seized by the British authorities on the ground that
@@ -4862,7 +4739,6 @@ In most respects it was worse. The killing of a slave,
 whether deliberate or impulsive, cost the perpetrator
 at this period, and much later, no more than a fine; and
 in 1816 the grand jury of Charleston declared that the
------File: 118.png---------------------------------------------------------
 frequency of negro homicide had for many years brought
 upon their city the reproach of the civilised world. In
 neither case were the slaves attached to the soil; but
@@ -4904,7 +4780,6 @@ is mercy and mildness."[235]
 edition, 1819, p. 60; <i>Correspondence between John Gladstone, M.P., and
 James Cropper</i>, 1824, p. 71; Abdy's <i>Journal</i>, 1835, i. 388; Buckingham,
 <i>The Slave States of America</i>, 1842, p. 106.]
------File: 119.png---------------------------------------------------------
 
 The Abolitionists had advocated the registration of
 slaves in the West Indies on the ground that there could
@@ -4938,7 +4813,6 @@ despatched south was estimated at about 6000.[236] The
 district of Columbia, under the direct rule of the Federal
 Government, was the chief seat of this traffic, and Washington
 was one of the most frequented slave marts in
------File: 120.png---------------------------------------------------------
 the world. A few years later, more money was said to
 be made in slave-trading within the United States than
 in almost any other business. It was considered good
@@ -4982,7 +4856,6 @@ Sunday, had it not been forbidden to teach them to
 read. In Jamaica the instruction of the slaves with a
 view to baptism had been enacted as early as 1696 and
 re-enacted in 1788 and 1826, and here and elsewhere the
------File: 121.png---------------------------------------------------------
 churches were open to all;[239] but Sunday was "a day of
 marketing, labour, dancing, and excesses of every kind";
 and it was affirmed by a friend of the planters that they
@@ -5017,7 +4890,6 @@ they were not prepared for the form it was to assume
 in the West Indies. "The usual practice has been to
 assemble numbers of the negroes either at the churches
 or on the estates, sometimes from fifty to a hundred or
------File: 122.png---------------------------------------------------------
 more; they are merely asked what their names are to
 be and then baptised <i>en masse</i>, the rector receiving half
 a crown currency for each person."[242]
@@ -5072,7 +4944,6 @@ The Moravians were never suspected of spreading
 disaffection among the slaves, and it might have been
 supposed that the Methodists would be equally trusted;
 for in the mother country they prided themselves on
------File: 123.png---------------------------------------------------------
 inculcating a "spirit of subordination and of willingness
 to work in the lower class," and indeed were denounced
 by Cobbett as "the bitterest foes of freedom in England."
@@ -5112,7 +4983,6 @@ difficult indeed to believe that what they objected to
 was the spirit and manner of the Wesleyans and not
 their purpose. These men were often crude and uncultivated
 and relied too much on the influence of religious
------File: 124.png---------------------------------------------------------
 terrorism;[245] but they were directed not to interfere in
 the civil relations of master and slave except to inculcate
 the duty of obedience and, so far as consistent with
@@ -5144,7 +5014,6 @@ the neatness of their habitations." "Our negroes," said
 a planter to one of Coke's colleagues, "are now twenty
 times better servants and consequently need not one-twentieth
 part of their former punishment"; and Sir
------File: 125.png---------------------------------------------------------
 George Rose said in the speech already quoted that, of
 two estates under his charge, the negroes on one, though
 baptised, were grossly depraved and immoral, whilst
@@ -5190,7 +5059,6 @@ parliamentary effort.
 
 [Footnote 248: In the first thirty years twenty-six Wesleyan missionaries succumbed
 to their exertions and the climate.--Watson, p. 66.]
------File: 126.png---------------------------------------------------------
 
 
 
@@ -5229,7 +5097,6 @@ Buxton.
 Wilberforce and Buxton, the two men whose names
 are associated respectively with the abolition of the
 slave trade and the abolition of slavery, had grown to
------File: 127.png---------------------------------------------------------
 manhood under very similar conditions. Both were of
 ancient but not distinguished ancestry; both were the
 grandsons of merchants who had acquired landed property
@@ -5268,7 +5135,6 @@ case by the circumstances of his birth and marriage.
 His mother and his wife both belonged to the Society of
 Friends; and he was the brother-in-law of Elizabeth
 Fry. His first public speech was delivered at a meeting
------File: 128.png---------------------------------------------------------
 of the Norwich Auxiliary Bible Society; but he made
 his mark with the public by an appeal at the Mansion
 House in 1816 on behalf of the Spitalfields weavers who
@@ -5312,7 +5178,6 @@ a more formidable undertaking than to prevent their
 importation from Africa; but those who essayed the
 former task were the heirs as well as the successors of
 those who had accomplished the latter. Humanitarianism
------File: 129.png---------------------------------------------------------
 had not exhausted itself in overpowering the slave
 trade. A year later, Sir Samuel Romilly procured the
 repeal of the death penalty in cases of pocket-picking;
@@ -5344,7 +5209,6 @@ the strongest non-political group in Parliament;[251] but
 it was now challenged on commercial as well as humanitarian
 grounds; and East Indians and philanthropists
 co-operated in attacking slavery both directly and
------File: 130.png---------------------------------------------------------
 through the protective system which alone in their
 opinion averted its collapse. Buxton had initiated a
 fiscal debate in connexion with the Colonial Trade Bill;
@@ -5393,7 +5257,6 @@ Buxton's speech was not equal to the reputation for
 weight rather than eloquence which he had gained by
 his powerful indictments of the criminal law.[253] He began
 by referring to the warnings he had received of "dreadful
------File: 131.png---------------------------------------------------------
 evils likely to be produced in the West Indies by the
 agitation of this subject," and showed forcibly enough
 that every project of reform, however trivial, had excited
@@ -5431,7 +5294,6 @@ were to be introduced; some measures--"but what
 I cannot say"--were to be taken to restrain the punitive
 discretion of the master, and some substitute was to be
 found for the driving system. The negroes had suffered
------File: 132.png---------------------------------------------------------
 more than enough to permit of these reforms being
 presented as a measure of reparation; but the idea
 was not calculated to commend them to the planters,
@@ -5473,7 +5335,6 @@ Sunday leisure, of securing to them by law the possession
 of their property, and of attaching them to the soil;
 and he must have surprised the Abolitionists by telling
 them that he went even further than they did on the
------File: 133.png---------------------------------------------------------
 question of the whip, holding that it must be discontinued,
 not only as a stimulus to both sexes in the field,
 but as a punishment for women. On the other hand,
@@ -5512,7 +5373,6 @@ action should be anticipated by some such scheme as
 had been proposed by Dundas. "I cannot reflect that
 this plan was not carried into effect without deep
 concern." He considered it a question of "extreme
------File: 134.png---------------------------------------------------------
 importance" whether the task of amelioration should
 be undertaken by Parliament or left to the colonial
 Assemblies; and, whilst he himself would have preferred
@@ -5552,7 +5412,6 @@ Sunday observance, making the safe assertion that the
 planters would readily agree to it "provided that the
 means of employing the time so given up to the negroes
 in religious instruction can, as I trust it will, be afforded."
------File: 135.png---------------------------------------------------------
 To emancipation in the manner advocated by Dundas
 and Buxton he was quite opposed, and indicated the
 very gradual manner in which he hoped this process
@@ -5591,7 +5450,6 @@ was reopened by the same speaker at a meeting of the
 Anti-Slavery Society in 1825, and was discussed at great
 length in its Second Report. Whitmore and his philanthropic
 friends denounced the commercial privileges
------File: 136.png---------------------------------------------------------
 enjoyed by the West Indian planters as "a system of
 pauperism," as that "pampering and protecting system
 which has hitherto kept them from all effective efforts
@@ -5637,7 +5495,6 @@ Indian but not foreign sugar. Nor was it clear why the
 worse for sugar-growing than for other British industries.
 And, if sugar, being a re-exported commodity, was only
 nominally protected, what became of the argument that
------File: 137.png---------------------------------------------------------
 those who bought it at the market price were subsidising
 slavery? In truth, the attempt to excite prejudice
 against the slave-owners on fiscal grounds was both
@@ -5679,7 +5536,6 @@ interdicted this practice on his own authority, but was
 sure that the Court of Policy would like to originate
 the measure and was "unwilling to deprive them of the
 satisfaction." He was equally confident that they
------File: 138.png---------------------------------------------------------
 would put a stop to the driving system as "repugnant
 to the feelings of every individual in this country," and
 he could not "too strongly recommend" as an immediate
@@ -5716,7 +5572,6 @@ General Murray, the Governor of Demerara, was himself
 a planter,[264] and carried out his instructions in anything
 but a zealous spirit. It was not till July 21 that he
 brought the despatch before the Court of Policy, and he
------File: 139.png---------------------------------------------------------
 then recommended that its consideration should be
 deferred till the 28th. No meeting of that date is recorded,
 and on August 4 the Governor introduced the
@@ -5764,7 +5619,6 @@ in Demerara. It was the only colony in which there was
 still a preponderance of African negroes over Creoles, and
 a considerable proportion of the latter had been snatched
 from their homes in the islands; for the inter-colonial
------File: 140.png---------------------------------------------------------
 slave trade was not abolished till 1825. Demerara had
 been in our possession for only nine years. The British
 planters disclaimed the harshness of their predecessors;
@@ -5793,7 +5647,6 @@ person as a means of "enabling the planter to judge
 of the doctrine held forth to his slaves."[267] Some planters
 adopted this precaution, some gave only a limited number
 of passes, and some gave them too late in the day. On
------File: 141.png---------------------------------------------------------
 many estates negroes were put in the stocks for holding
 meetings and were even deprived of their hymn-books.
 
@@ -5841,7 +5694,6 @@ burning; but the whites were imprisoned or put in the
 stocks; their houses were ransacked for arms, and two
 overseers who offered resistance were killed. For several
 days small bodies of regulars and militia were engaged
------File: 142.png---------------------------------------------------------
 in dispersing the rebels, who had a few muskets and
 pistols, but were armed mostly with "machets" or cane-knives.
 The officers did their best to avoid bloodshed;
@@ -5888,7 +5740,6 @@ Colonies which could not maintain a sufficient
 number of clergy and teachers might expect assistance
 from Parliament, but only if their market day had been
 changed. As the slave could not be adequately protected
------File: 143.png---------------------------------------------------------
 so long as he was not recognised as a legal witness, it
 was recommended that he should be admitted in this
 capacity "in all except perhaps certain cases," if he
@@ -5926,7 +5777,6 @@ were to be established, and the depositor was to be
 allowed to name his heir. Governors were required to
 urge upon their Assemblies the importance of complying
 as soon as possible with the wishes of the Government
------File: 144.png---------------------------------------------------------
 in "a spirit of perfect and cordial co-operation"; and
 the Colonial Secretary was to be informed at once of any
 serious opposition in order that it might be brought
@@ -5966,7 +5816,6 @@ their lives and property were endangered by the anti-slavery
 agitation in Britain, protested against the right
 of Parliament to infringe upon their legislative independence,[272]
 and expressed their confidence that "the
------File: 145.png---------------------------------------------------------
 recent calamity at Demerara" would turn the Government
 "against the dangerous innovations of our enemies
 and in future induce them to pause before they give
@@ -6001,7 +5850,6 @@ nature of the circumstances would admit to render the
 slave population as happy and comfortable in every
 respect as the labouring class in any part of the world."
 They would have liked, "if left to themselves," to go
------File: 146.png---------------------------------------------------------
 even further in the way of amelioration; but, in the
 critical situation produced by the intervention of the
 British Parliament, they thought "the present moment
@@ -6049,7 +5897,6 @@ were hanged "with all due solemnity and decorum."
 In one of the two other parishes supposed to be infected,
 that of St. James, most of the prisoners were given an
 excellent character by their overseer, who described
------File: 147.png---------------------------------------------------------
 their accusers as "great nuisances to the estate"; and
 the Duke in this case could find no trace of "concert or
 combination amongst the negroes for any criminal purpose."
@@ -6091,9 +5938,8 @@ preacher."
 
 Insurrection in Demerara, plots in Jamaica, riots
 in Barbados, defiant or evasive Assemblies--this was
-an alarming response to the mild admonitions of Parlia-*
------File: 148.png---------------------------------------------------------
-*ment on behalf of the slaves; and Zachary Macaulay
+an alarming response to the mild admonitions of Parliament
+on behalf of the slaves; and Zachary Macaulay
 was far from expressing the general opinion when he
 assured Wilberforce and Buxton that the disturbances
 were "the work of Canning, Bathurst and Co., and not
@@ -6125,7 +5971,6 @@ generous and as good as ever breathed," had given this
 proof of their spirit, and declared that "the impudent
 vagabonds in Barbados richly merited the pulling down
 of their den."[278] Little more congenial to the Abolitionists
------File: 149.png---------------------------------------------------------
 was the atmosphere of Parliament. Buxton thought
 himself the most unpopular man in the House, and wrote
 to a friend, "The degree, I will not call it of opposition,
@@ -6176,7 +6021,6 @@ and in the Commons by Canning. If the West Indian
 peers were not satisfied with the speech of the Colonial
 Secretary, they must have been hard to please. The
 resolutions of May 15, which he read, were an express
------File: 150.png---------------------------------------------------------
 avowal that the condition of the slaves ought to be
 improved with a view to preparing them for freedom.
 Yet Bathurst said that the Assembly of Barbados had
@@ -6214,7 +6058,6 @@ State where other remedies have failed to stay the raging
 of some moral or political pestilence." He proposed,
 therefore, to persevere in his policy of "temperate but
 authoritative admonition"; and he assured any member
------File: 151.png---------------------------------------------------------
 of the Jamaica Assembly who might be conning the
 speeches of Washington and Franklin in order to prepare
 himself for denouncing the encroachments of the mother
@@ -6253,7 +6096,6 @@ object, it was merely "exciting irritation." Ellis,
 speaking for the West Indians, said that the Assemblies
 would give way if they were not coerced, and especially
 if they were not called upon to adopt "measures of
------File: 152.png---------------------------------------------------------
 doubtful prudence till they had seen them elsewhere in
 successful operation."[281]
 
@@ -6294,7 +6136,6 @@ case, its personal history was extremely sad. Smith
 was consumptive and had been on the point of leaving
 "the steaming swamps" of Demerara for a healthier
 climate when he was arrested on August 21, 1823.
------File: 153.png---------------------------------------------------------
 Before and during his trial, which did not begin till
 October 13 and lasted for six weeks, he was closely confined.
 The court recommended him to mercy; but
@@ -6328,9 +6169,8 @@ rising had originated amongst the negroes who were
 under Smith's influence and that several of the leaders
 were connected with his chapel.[282] The Governor and the
 missionary had never been on good terms. When the
-latter presented his credentials in 1817, Murray is re-*
------File: 154.png---------------------------------------------------------
-*ported to have said that he would be expelled if he taught
+latter presented his credentials in 1817, Murray is reported
+to have said that he would be expelled if he taught
 the negroes to read. During an epidemic of small-pox
 in 1819 Smith had reopened his chapel to negroes on
 other plantations sooner than the authorities approved;
@@ -6366,7 +6206,6 @@ him, he would probably have undeceived them from the
 pulpit. But one of the slave prisoners, who must all
 have been sorely tempted to propitiate the authorities
 by incriminating Smith, said that the latter had been
------File: 155.png---------------------------------------------------------
 informed by Quamina, one of his deacons, on the day
 before the revolt, when the witness was the only other
 person present, that two of the negroes were advocating
@@ -6420,7 +6259,6 @@ have had from a jury of planters; and we find that,
 whilst the court which tried the negro prisoners was
 composed mainly of officers belonging to the local militia,
 Smith's judges, with two exceptions, were officers of the
------File: 156.png---------------------------------------------------------
 regular army. The London Missionary Society said in
 its petition that the object was to secure for the prosecution
 the advantage of slave evidence; but Brougham
@@ -6454,7 +6292,6 @@ did admit it, but only when it suited their purpose.
 Thus one witness for the defence was not allowed to
 relate a conversation in which he himself had taken part,
 whilst another was compelled to answer a question
------File: 157.png---------------------------------------------------------
 bearing implicitly on a confession[289] which from its manifest
 absurdity had been suppressed.
 
@@ -6502,7 +6339,6 @@ which he had been proclaiming, could have prevented
 a dreadful effusion of blood here and saved the lives
 of those very persons who are now, I shudder to write
 it, seeking his life." Austin testified at the trial that,
------File: 158.png---------------------------------------------------------
 when it was remarked to one of the insurgents that they
 had shed little or no blood, the reply was, "It is contrary
 to the religion we profess: we cannot give life and
@@ -6544,7 +6380,6 @@ but for the benefit of the negro he had ventured only to
 propose that the children of three or four contiguous
 estates should be assembled twice a week for oral instruction,
 no method "in the present state of public
------File: 159.png---------------------------------------------------------
 opinion" being liable to so few objections. In other
 words, the children must not be taught to read. To
 provide additional places of worship was the first desideratum.
@@ -6586,7 +6421,6 @@ was to close at ten in the morning. The duty of
 supervising and enforcing the regulations was entrusted
 to the magistrate who in this colony had acted as
 "guardian and protector of slaves"; and Spanish
------File: 160.png---------------------------------------------------------
 usage was also confirmed in the provisions for compulsory
 manumission. The slave was to be entitled to purchase
 his own freedom and that of any member of his family;
@@ -6622,7 +6456,6 @@ that any master who had been twice convicted of
 "any cruel or unlawful punishment" should not only
 be fined or imprisoned, but should forfeit all slave property
 and be incapacitated for owning or managing it
------File: 161.png---------------------------------------------------------
 in future. Woodford pleaded for a reconsideration of
 this article which had "really created great consternation,"
 urging that female slaves were "allowed by all
@@ -6666,7 +6499,6 @@ addition to Sundays and thirty Church festivals.[296] In
 ordinance was issued which reduced the week-day allowance
 of time to seventeen days--Saturday afternoon
 during six months of the year and four annual holidays.[297]
------File: 162.png---------------------------------------------------------
 In the debate of 1823 Buxton had proposed that the
 slaves should have another day instead of Sunday for
 cultivating their grounds. Canning had assented to
@@ -6713,7 +6545,6 @@ that, when Bathurst wrote on July 9, 1823 to recommend
 a limited admission of slave evidence, the Council
 of Trinidad on that very day was stating, in answer to
 a question, that it had always been received there
------File: 163.png---------------------------------------------------------
 <i>quantum valeat</i>.[299] The Order conformed to Bathurst's
 view, which was, as we have seen, that slaves should be
 admitted as witnesses only in cases which did not affect
@@ -6754,9 +6585,8 @@ to adopt and enforce this view.[301]
 
 It was held that, as the evidence of a slave could not
 be received in a civil suit in favour of his master, owing
-to the coercive power of the latter, so by way of com-*
------File: 164.png---------------------------------------------------------
-*pensation it could not be received against him;[302] but
+to the coercive power of the latter, so by way of compensation
+it could not be received against him;[302] but
 the safeguards mentioned by Peel would have sufficed
 in both cases; and as for the remaining restriction, that
 slave evidence should not be allowed in capital charges
@@ -6800,7 +6630,6 @@ revised and finally adjusted by James, afterwards Sir James, Stephen,
 who was then counsel to the Colonial Office. His father, the most
 extreme of Abolitionist writers, described the Order as "a parcel of
 trash."--Hansard (1826), xiv. 1081.]
------File: 165.png---------------------------------------------------------
 
 The Government had announced that the Trinidad
 Order would be extended to the other Crown colonies;
@@ -6836,7 +6665,6 @@ authorise the flogging of females, and they could also
 plantations. Slaves were not to marry without consent
 of their owners, because marriage under the Dutch
 law conferred privileges which would be inconsistent
------File: 166.png---------------------------------------------------------
 with a state of slavery. Only on the same condition
 were they to be allowed to hold property, and actions
 for its protection were to be brought, not by the slaves,
@@ -6875,7 +6703,6 @@ now to be adopted"--which indeed they had prepared
 "with trembling hands"--and implored the King to
 protect them "by arming his representative in this
 colony with those suspensive powers."
------File: 167.png---------------------------------------------------------
 
 Though Dutch institutions may have been less amenable
 than Spanish to the royal authority, there was
@@ -6916,7 +6743,6 @@ was not mentioned in his circular despatch.]
 
 The obstinacy shown in Demerara was carried much
 further in the adjoining colony of Berbice. Here the
------File: 168.png---------------------------------------------------------
 Council took the same line as the Court of Policy, that
 is to say, they resolved on August 12, 1823, to abolish
 the driving whip and the flogging of women, but persuaded
@@ -6956,7 +6782,6 @@ which, after changing hands more than a dozen times,
 had been captured finally from the French in 1803 and
 ceded in 1814. It had recently been devastated by
 hurricanes;[306] during the previous fifteen years scores
------File: 169.png---------------------------------------------------------
 of plantations had been abandoned; and the authorities
 pleaded with some reason that they were not in a position
 to deal liberally with their slaves, who, moreover, were
@@ -6998,7 +6823,6 @@ which did not acknowledge even the supremacy of
 Parliament. The Order in Council had barely come
 into operation in Trinidad when it was being sent round
 for imitation to the self-governing colonies; and in
------File: 170.png---------------------------------------------------------
 their case example was to prove as fruitless as precept.
 Jamaica had the first offer, the despatch to this colony
 being dated July 14, 1824, to all the others July 26. We
@@ -7038,7 +6862,6 @@ but the planters had not recovered their
 equanimity, imperfect enough at best, when Bathurst's
 despatch, enclosing the Trinidad Order and notifying
 the appointment of colonial bishops, reached Jamaica
------File: 171.png---------------------------------------------------------
 early in September, 1824. Popular demonstrations of the
 same tropical luxuriance as had characterised those of
 the previous autumn were speedily organised. Exulting
@@ -7075,9 +6898,8 @@ the adoption of any measures interfering with long established
 institutions," and expressed regret that the motives
 of prudence which had induced the Government to delay
 the execution of the Order in Demerara "should not
-have restrained it from pressing the immediate con-*
------File: 172.png---------------------------------------------------------
-*sideration of this subject" on Jamaica in circumstances
+have restrained it from pressing the immediate consideration
+of this subject" on Jamaica in circumstances
 which they described as "infinitely more critical."
 
 Next year it was again proposed to admit slave
@@ -7117,7 +6939,6 @@ Bathurst's suggestions in the despatch of July 1823
 were said to have been adopted so far as "local circumstances"
 would allow. Mr. Moe, the author of this
 measure and Speaker of the Assembly, sought in 1824
------File: 173.png---------------------------------------------------------
 to conciliate his audience by denouncing "the diabolical
 falsehoods and infamous aspersions of a few interested
 and designing hypocrites moving in terrific phalanx to
@@ -7155,7 +6976,6 @@ after a violent quarrel between the Council and the
 Assembly, the Bill passed and was transmitted to
 London, where it was promptly annulled; and the two
 Houses in their address to the Governor at the close
------File: 174.png---------------------------------------------------------
 of the session showed no disposition to accept the reforms.
 The Council affirmed that some of them would not in
 their opinion promote either the welfare of the slave or
@@ -7195,7 +7015,6 @@ of manumission had been granted to owners having
 only a limited interest, and that the right of slaves to
 receive legacies, though not to defend them at law, had
 been recognised. None of the colonies had sanctioned
------File: 175.png---------------------------------------------------------
 compulsory manumission or established savings banks
 or prohibited the flogging of women; and, having no
 appetite for a square meal of reform, they had made a
@@ -7236,7 +7055,6 @@ manumission.[312]
 of Tobago."--Hansard (1831), iii. 1453.]
 
 [Footnote 312: <i>P.P.</i>, 1826, vol. xxvi.]
------File: 176.png---------------------------------------------------------
 
 The general impression produced by the contumacy
 of the colonies was not much improved by the concessions
@@ -7276,7 +7094,6 @@ half to three-fourths of the self-governing colonies had
 adopted some of the principal reforms. The Abolitionists
 were unable to test the accuracy of these "latest
 accounts," and were probably more gratified when they
------File: 177.png---------------------------------------------------------
 found that the colonies, whatever might have been the
 measure of their disobedience, were to be brought sharply
 to book. Hitherto they had been subjected to two
@@ -7315,7 +7132,6 @@ to speak or even to understand English, were in all but
 one case undefended by counsel; that the witnesses,
 without being cross-examined, contradicted both themselves
 and each other; and that the first batch of
------File: 178.png---------------------------------------------------------
 prisoners was tried by the magistrate who had avowed
 his anxiety to have executions before Christmas.[314] Hearsay
 evidence, only too plentiful in the Smith case, was
@@ -7351,7 +7167,6 @@ the technical legality of colonial justice. "On the
 question of the trials," wrote a West Indian member
 to a friend in the colonies, "there was only one feeling
 in the House that such a state of law was utterly
------File: 179.png---------------------------------------------------------
 indefensible. You can scarcely form a conception of the
 strong impression which these trials have made on the
 public mind."[315]
@@ -7397,7 +7212,6 @@ been effected by the most powerful exercise of eloquence."
 If the slave-owners expected that they would be
 treated with more indulgence in the Upper House, they
 were now to be undeceived. The Lords were more than
------File: 180.png---------------------------------------------------------
 ready to confirm the resolutions--indeed some of them
 wished to know why the request for their concurrence
 had been so long delayed; and slavery had never been
@@ -7432,7 +7246,6 @@ of the admiral, took part in the discussion. The former
 said that slavery was no more contrary to Christianity
 than the divine right of kings, which had once been an
 article of faith; but, whilst referring to the Abolitionists
------File: 181.png---------------------------------------------------------
 as contending for "the prize of vituperative eloquence
 to be awarded by pious and sympathising ladies," he
 acknowledged with respect the cry of indignation which
@@ -7474,7 +7287,6 @@ refrained from suggesting any specific measures only
 because the present session was too far advanced.
 Speaking rather as a prosecuting counsel than as a statesman,
 and not always either accurate or fair,[319] he filled
------File: 182.png---------------------------------------------------------
 twenty-five columns of Hansard in endeavouring to
 prove that the colonies had incurred that degree of guilt
 which, as defined by Canning in 1823, was to bring down
@@ -7512,7 +7324,6 @@ was complimented, but happily he was also controverted,
 by Canning, who declared with his usual felicity and
 force that this item was the most essential feature of
 the Government programme. All the other clauses went
------File: 183.png---------------------------------------------------------
 but to mitigate slavery. "<i>This</i> clause is the way <i>out</i>
 of that system, the opening by which slavery itself may
 <i>escape</i> gradually, and as it were imperceptibly, without
@@ -7557,7 +7368,6 @@ country--an object which they were determined to
 accomplish, and that the only difference was as to the
 means and time of its accomplishment." Even Lord
 Eldon was amongst the emancipators; and public
------File: 184.png---------------------------------------------------------
 opinion would have welcomed "any measure of rigour"
 for enforcing the Trinidad regulations. The Abolitionists
 wanted this question to be settled over the heads of the
@@ -7600,7 +7410,6 @@ was not known at the Colonial Office till the end of the
 year, when it appeared that the Assembly of Jamaica
 had declined to endanger their lives and property by
 adopting an experiment which, as they asserted, was
------File: 185.png---------------------------------------------------------
 not a success in Trinidad, and had returned to their
 perennial task of amending the slave laws. Under this
 new scheme slave evidence was at last admitted, but on
@@ -7638,7 +7447,6 @@ can be pursued with due regard to the civil existence
 and welfare of this colony."[324] The effect, and no doubt
 also the object, of thus amending old laws instead of
 enacting new ones was not only to mingle severity and
------File: 186.png---------------------------------------------------------
 mildness in the manner indicated by Horton, but to
 make it impossible to judge accurately how much or how
 little had been done in the way of reform. Everything
@@ -7705,7 +7513,6 @@ Assembly voted a sum of £3,000 currency to their pious champion.
 A text less favourable to West Indian commentators is Exodus, c. xxi.
 v. 16: "He that stealeth a man and selleth him, or if he be found in his
 hand, he shall surely be put to death."]
------File: 187.png---------------------------------------------------------
 
 A model system of slavery, framed and supervised
 by the British Government, had now been in operation
@@ -7728,7 +7535,6 @@ but where the slaves grew their own food, as in Trinidad,
 he must be satisfied with as much less than six days as
 would enable them to discharge this task without working
 on Sunday. Argument was useless. Not only were
------File: 188.png---------------------------------------------------------
 the slave-owners content that Sunday labour should
 continue for want of a substitute, but, when this pressure
 failed, they did not hesitate to violate the Order in
@@ -7774,7 +7580,6 @@ to freedom.
 
 [Footnote 331: M'Donnell says that it continued; but the rate of manumission
 in Trinidad, 1819-25, was only three per cent., the same as in Antigua.]
------File: 189.png---------------------------------------------------------
 
 Nevertheless, though the Order had not enlarged the
 fixed allowance of spare time, there was one of its provisions
@@ -7811,9 +7616,8 @@ task and thus enable these "royal slaves" to qualify
 for compulsory manumission without injuring their
 health. But the plan he adopted was to deprive them of
 all prospect of continuous leisure by setting three tasks
-daily, which were to be done respectively before break-*
------File: 190.png---------------------------------------------------------
-*fast, and before and after dinner; and the result was so
+daily, which were to be done respectively before breakfast,
+and before and after dinner; and the result was so
 far satisfactory that he had "now scarcely any sick,"
 whereas previously many slaves were in hospital. Woodford
 reported this procedure to the Under-Secretary
@@ -7853,7 +7657,6 @@ had been produced in court. Two very serious charges--one
 of rape, the other of murder--had to be abandoned;
 and it seemed only too probable that "crimes would
 increase and that offenders would escape punishment
------File: 191.png---------------------------------------------------------
 altogether." In these circumstances the Governor took
 upon himself to issue a proclamation declaring that no
 slave should be rejected as a witness who, if free, would
@@ -7892,9 +7695,8 @@ been most opposed to the new code now acknowledged
 that their apprehensions had been unfounded; and
 Woodford was not without hope that the planters in
 general, if nothing occurred in the home country to
-revive their fears, would "gradually become less dis-*
------File: 192.png---------------------------------------------------------
-*posed to attribute to the operation of the Order in Council
+revive their fears, would "gradually become less disposed
+to attribute to the operation of the Order in Council
 every inconvenience arising in the management of their
 properties."
 
@@ -7932,13 +7734,11 @@ in office and those in opposition." In 1828 the political
 disabilities of Dissenters were removed; in 1829 Wellington
 and Peel alienated a large section of their followers
 by conceding Catholic relief; and on July 13, 1830,
------File: 193.png---------------------------------------------------------
 when Brougham proposed, or was understood to propose,
 the immediate emancipation of the slaves, France was
 on the verge of that "July Revolution" which in this
 country was to usher in the fierce struggle for parliamentary
 reform.
------File: 194.png---------------------------------------------------------
 
 
 
@@ -7977,7 +7777,6 @@ in both colonies held a meeting at which six of their
 number were appointed to protect their interests. This
 committee petitioned that compulsory manumission
 should be arrested in Berbice and not introduced into
------File: 195.png---------------------------------------------------------
 Demerara till they had been heard against it before
 the Privy Council; and, in view of an inquiry which
 threatened to be protracted, the contested clause in the
@@ -8019,7 +7818,6 @@ These objections were more ingenious than solid;
 but it was also maintained that the system, whether
 good or bad, would be unworkable; and the question
 in this form was raised by Wilmot Horton, now out of
------File: 196.png---------------------------------------------------------
 office, who in 1828 moved that the evidence adduced
 by the petitioners should be laid before Parliament.
 His contention was that the Spaniards had established
@@ -8057,7 +7855,6 @@ and be relieved from "the only evil of magnitude
 which in his estimation this world ever presented to
 him, <i>persevering daily labour</i>." This difficulty was also
 foreseen by a writer who suggested that the Crown should
------File: 197.png---------------------------------------------------------
 take possession of unoccupied land and by exacting a
 rent compel the negro to work.[335]
 
@@ -8096,7 +7893,6 @@ It now appeared that the non-resident proprietors
 meant, not only to oppose compulsory manumission,
 but to identify themselves in general with the colonial
 Assemblies. In 1826 appeared a pamphlet, written by
------File: 198.png---------------------------------------------------------
 Alexander M'Donnell, Secretary to the West Indian
 Committee, and professing to express their views, which
 bore the significant title, "The West India Legislatures
@@ -8142,7 +7938,6 @@ its identity in interest with the colonial legislatures and its implicit
 confidence in their proceedings.]
 
 It will be well at this point to indicate the succession
------File: 199.png---------------------------------------------------------
 of Ministries with which we shall have to deal. Canning,
 who had been the leading member of Lord Liverpool's
 Government in the House of Commons, became Prime
@@ -8181,7 +7976,6 @@ against persons of mixed blood; and, when
 Bryan Edwards published his "History of the British
 West Indies" in 1793, the position of these people in
 Jamaica had become so intolerable as to make them
------File: 200.png---------------------------------------------------------
 "wretched to themselves and useless to the public."[338]
 They could not give evidence in criminal cases against
 whites and in this respect were worse off than the slaves
@@ -8213,7 +8007,6 @@ similar movement in Jamaica failed;[339] and, three years
 later, when a number of whites petitioned in their favour,
 relief was refused to the coloured Christians who had
 asked for it, but was bestowed, unsolicited, on the Jews.[340]
------File: 201.png---------------------------------------------------------
 As owners of property the mulattos had now almost as
 good a claim as the Jews to the franchise. Many of the
 coffee plantations and all but one of the pimento plantations
@@ -8267,7 +8060,6 @@ consideration. The Barbadian code certainly fared
 better than its framers were entitled to expect. This
 was the Act which had been passed, as we have seen,
 rather in place than in fulfilment of Bathurst's eight
------File: 202.png---------------------------------------------------------
 drafts. The Council of the colony believed that the
 measure had no chance of receiving the royal assent as
 it left out some of the chief recommendations for which
@@ -8302,7 +8094,6 @@ when they asked how long the Government
 meant to "engage in this unceasing conflict of clauses
 and enactments, this strife of words which leads to no
 useful result."[342] In 1828 the Bill was reintroduced and
------File: 203.png---------------------------------------------------------
 passed "precisely in the same words as the old law, with
 the difference of dates"; and next year it passed again,
 this time somewhat improved as a slave code, but
@@ -8346,7 +8137,6 @@ of the preceding Assembly, they claimed, as usual, "the
 honour of having on every occasion of this sort led the
 way towards improvement"; but no answer was returned
 to the Governor when in May 1828 he complained
------File: 204.png---------------------------------------------------------
 that he had heard nothing of these Bills for over ten
 months, and in August he had to report that they had
 all been rejected. A Slave Consolidation Act was indeed
@@ -8384,7 +8174,6 @@ Governors he declared that, unless the colonial legislatures
 should strengthen the hands of their friends in
 this country by giving some practical proof of their concurrence
 in the principle of amelioration, "it will soon
------File: 205.png---------------------------------------------------------
 become difficult and inadvisable, if not impossible, to
 stem the impatience of the people of these kingdoms
 for some efficient and authoritative interference."[347] The
@@ -8431,7 +8220,6 @@ as had been the patience of the mulattos, it now gave
 way under the persistent refusal to admit them to citizenship;
 and in 1829 they set up <i>The Watchman</i>, and a
 provincial newspaper called <i>The Struggler</i>, in which they
------File: 206.png---------------------------------------------------------
 warmly attacked the Assembly for its treatment not
 only of themselves but of the missionaries and announced
 their determination to co-operate with the British
@@ -8473,7 +8261,6 @@ which was proposed by Buxton, declared that slavery,
 not having been ameliorated by the colonial legislatures
 in accordance with the resolutions passed by the House
 of Commons on that day seven years ago, should as
------File: 207.png---------------------------------------------------------
 soon as possible be abolished. Buxton readily accepted
 a suggestion that all British children born on and after
 the first of January next should be declared free; but
@@ -8512,7 +8299,6 @@ but alarm the planters, asserting as a lawyer that man
 could have no property in his fellow creatures. "Talk
 not to me of such monstrous pretensions being decreed
 by Acts of Parliament and recognised by treaties."
------File: 208.png---------------------------------------------------------
 Such language would have dismayed Canning; but the
 present Ministers seemed rather to have receded than
 advanced from his position. Both Murray and Peel
@@ -8552,7 +8338,6 @@ Wilberforce retired from Parliament at the general
 election of 1830, and his place as one of the four members
 for Yorkshire--all pledged to abolition--was taken by
 Brougham. The opponents of slavery were highly
------File: 209.png---------------------------------------------------------
 gratified by the evidence afforded on this occasion of
 the popularity of their cause; but they could not fully
 realise at the time how greatly they and all other
@@ -8595,7 +8380,6 @@ The Nonconformist element was very strong in this party; and, of
 come from Dissenters.--Hansard (1830), i. 1052.]
 
 Buxton, though he credited the new Ministry with a
------File: 210.png---------------------------------------------------------
 detestation of slavery equal to his own,[353] was well aware
 that they could do no more than mitigate this evil till
 they had settled the more urgent question of parliamentary
@@ -8631,7 +8415,6 @@ Order in Council[355] which was then in preparation, and
 intimated that colonies desirous of participating in the
 proposed fiscal benefit would have to adopt it "word
 for word." This was the mildest possible application
------File: 211.png---------------------------------------------------------
 of Canning's suggestion that, if the colonies proved
 obdurate, restraints might be put on their commerce;
 but it was too severe for his Tory successors. Horace
@@ -8680,7 +8463,6 @@ had been omitted, though of more importance
 than some which were included; and, a fortnight later,
 he had required them to furnish information on these
 points with a view to completing the code. Nevertheless
------File: 212.png---------------------------------------------------------
 Lord Howick's announcement that a new and Whig
 edition of this edict was not only being prepared, but
 was to be established throughout the West Indies created
@@ -8717,7 +8499,6 @@ Order in Council, as finally adjusted on November 2,
 1831, was sent out by him on the 5th. A few changes
 had been made[358] in consequence of representations from
 proprietors and merchants connected with the Crown
------File: 213.png---------------------------------------------------------
 colonies; but these representations, copies of which were
 enclosed, had been used mainly as a means of anticipating
 the objections most likely to be raised in the
@@ -8755,7 +8536,6 @@ answer: What power is so vague, so loose, and so contrary
 to approved principles as that with which the
 law invests the owner?" In a subsequent despatch
 it was stated that the discretionary power allowed to
------File: 214.png---------------------------------------------------------
 Governors under the previous Order had in this case
 been reduced to the narrowest limits.
 
@@ -8795,7 +8575,6 @@ cultivation and the manufacture of sugar.[359] If the
 Lancashire cotton manufacturer could legally exact
 twelve hours of labour from persons under sixteen, it
 was naturally asked why the planter should be prohibited
------File: 215.png---------------------------------------------------------
 from exacting more than nine hours from a full-grown
 negro. The Government subsequently explained that
 they did not mean to prevent the slave working longer
@@ -8836,9 +8615,8 @@ preparing for secession they even proposed to raise a
 permanent militia. Committees of correspondence were
 formed in some of the parishes, and a meeting of delegates
 was held at Spanish Town on November 28. The
-agitators were mainly overseers and attorneys. Conse-*
------File: 216.png---------------------------------------------------------
-*quently it was not their own but other people's property
+agitators were mainly overseers and attorneys. Consequently
+it was not their own but other people's property
 that they proposed to put under a foreign flag; and the
 immediate, though not the worst, effect of their resolutions
 was to intensify the quarrel between the whites
@@ -8873,7 +8651,6 @@ amelioration of slavery, and consequently it would be
 conferred only on those colonies in which an Act had
 been passed declaring "simply and without qualification"
 that the Consolidated Order in Council had the
------File: 217.png---------------------------------------------------------
 force of law. To permit verbal alterations would be
 to revive the "interminable controversy" as to the
 sufficiency of colonial Acts; and Goderich concluded
@@ -8918,7 +8695,6 @@ that it was held responsible for methods and statements
 which it did not always approve. Sturge was the life
 and soul of the movement, which continued from July
 to the late autumn, when it was suspended in deference
------File: 218.png---------------------------------------------------------
 to the efforts for parliamentary reform; and so great
 was his influence in the Midlands that Birmingham as
 a centre of operations was second only to London.[364]
@@ -8961,7 +8737,6 @@ was delayed, the Governor could hold out no hope that
 it would be favourable.
 
 The slave-owners were never to have another chance
------File: 219.png---------------------------------------------------------
 of conforming to the resolutions of 1823; but their
 deplorable situation at this period made it an ungrateful
 task to coerce them even for their good. They were
@@ -9004,7 +8779,6 @@ in his slave, the <i>Watchman</i> was proclaiming the natural
 equality of mankind and presenting pictures of slavery
 which Goderich described as "most disgusting and
 appalling."
------File: 220.png---------------------------------------------------------
 
 No pains were taken, and probably none would have
 availed, to conceal from the slaves a movement in which
@@ -9040,7 +8814,6 @@ November 2, 1831, Beaumont, one of the most prominent
 members of the Assembly and a man of great independence
 and courage, brought forward a motion in favour
 of compulsory manumission. But this motion, and
------File: 221.png---------------------------------------------------------
 another to prohibit the flogging of female slaves, were
 thrown out by a majority of twenty-five to three.
 
@@ -9080,7 +8853,6 @@ by oath not to resume work after the Christmas,
 holidays.
 
 It is curious to find how legible, and yet how little
------File: 222.png---------------------------------------------------------
 regarded, were the outward manifestations of this plot.
 There had been no serious rising of the slaves in Jamaica
 for nearly seventy years; and the constant talk of disaffection
@@ -9119,7 +8891,6 @@ were to be allowed at Christmas. The 25th December,
 1831, was a Sunday, and the slaves ought to have had
 the three following days. Yet in a letter dated December
 28 the Custos or senior magistrate of Trelawney
------File: 223.png---------------------------------------------------------
 reported, "Nine-tenths of the whole slave population
 have this morning refused to turn out to work." It
 appears from the newspapers that on the previous day
@@ -9159,7 +8930,6 @@ probably have been arrested at this point if the task
 of its suppression had not fallen into incompetent hands.
 Owing to the custom of maintaining a guard during the
 Christmas holidays, the militia were more or less under
------File: 224.png---------------------------------------------------------
 arms; but they were all in or near the coast towns,
 with the exception of the Western Interior Regiment--all
 planters and under a planter-colonel named Gignon.
@@ -9199,7 +8969,6 @@ reported to the Governor that tranquillity was "fast
 returning" and that crowds of negroes were coming in
 to avail themselves of the proclamation. The militia
 were more active in putting down the remains of the
------File: 225.png---------------------------------------------------------
 revolt than they had been in confronting its outbreak.
 Beaumont had a great contempt for their officers whom,
 in allusion to their commissions, he called "parchment
@@ -9251,7 +9020,6 @@ negroes that they must cease work when they saw "a star fixed to one
 corner of the moon," and a well-stocked wine-cellar was discovered
 under his chapel! The scene of the rising is vividly described in
 Miss Gaunt's <i>Where the Twain Meet</i>, 1922, p. 171.]
------File: 226.png---------------------------------------------------------
 
 This rising could not fail to revive the old controversy
 as to the effect on the negroes of religious
@@ -9283,7 +9051,6 @@ most of the rebels assumed to be Baptists were so only
 in name; and we need not stop to examine the hallucination
 of the planters, which was frankly avowed in the
 <i>Courant</i>, that the missionaries had preached rebellion
------File: 227.png---------------------------------------------------------
 from the pulpit and even incited their converts to use
 the torch as well as the sword. All efforts to incriminate
 the missionaries failed, though six were arrested and
@@ -9312,7 +9079,6 @@ could keep it in check only by inculcating the Christian
 virtues of resignation and patience. This was not so
 difficult in such islands as Antigua and St. Christopher
 where they worked under the patronage of the planters;
------File: 228.png---------------------------------------------------------
 and even in Jamaica, where the slave was often flogged
 or imprisoned for attending chapel, they were wonderfully
 successful. In St. Thomas-in-the-East the agitation
@@ -9367,7 +9133,6 @@ to be signed by those who would volunteer to destroy
 the Dissenting chapels; and the work was begun at
 Falmouth on February 7, when "the brave and intrepid
 men of the St. Ann's Regiment," encouraged by two of
------File: 229.png---------------------------------------------------------
 their officers and by several magistrates, distinguished
 or rather "ennobled themselves by razing to the earth
 that pestilential hole, Knibb's preaching shop."[373] This
@@ -9403,7 +9168,6 @@ Church Union amongst their men when actually under
 arms were dismissed; Colonel Hilton, "father of the
 Union," having taken part in a meeting to protest against
 this step, was also dismissed; and on January 29, 1833,
------File: 230.png---------------------------------------------------------
 in terms of a royal proclamation, the Union was suppressed.
 A few days later, Colonel Brown had the
 audacity to make a speech to the troops on parade reflecting
@@ -9449,7 +9213,6 @@ agitation which was coming rapidly to a crisis in England.
 In the autumn of 1831 the House of Lords had thrown
 out the Reform Bill; rioting and general commotion
 had ensued; and now in the spring of 1832 the same
------File: 231.png---------------------------------------------------------
 measure was again passing through the Commons. The
 West Indian magnates were nearly all Anti-Reformers;
 they knew that the abolition of slavery, which their
@@ -9491,7 +9254,6 @@ to decide whether the reward had been earned.[377]
 It was on March 23 that Howick thus defended the
 Government; but the colonists had a more favourable
 field of action than a Whig House of Commons; and
------File: 232.png---------------------------------------------------------
 on April 17 a petition was presented to the Lords from
 a meeting of West Indian proprietors and merchants
 in which they prayed that the state of their interests
@@ -9528,7 +9290,6 @@ had been built in the West Indies than anywhere else
 in the same period. The Duke of Wellington remarked
 that compulsory manumission was the only one of the
 proposed reforms that had not been adopted in "some
------File: 233.png---------------------------------------------------------
 one or other" of the colonies--which, if true, was, as
 Brougham said, not surprising, there being fourteen or
 fifteen of these reforms and the same number of colonies.
@@ -9571,7 +9332,6 @@ obtain what they conceived to be a security for their
 political liberties, he entreated them to bear in mind
 what this political liberty was, compared to the personal
 freedom denied to the slave." Buxton evoked great
------File: 234.png---------------------------------------------------------
 enthusiasm by declaring that he was "for total emancipation,
 for emancipation with as little delay as honest
 necessity would allow"; but the Whigs were greatly
@@ -9606,7 +9366,6 @@ his experience as "a continual tooth-drawing the whole
 evening." Nevertheless he stood firm, and at the close
 of the debate he not only repudiated the resolutions as
 a mere cause of delay but made it clear that he thought
------File: 235.png---------------------------------------------------------
 the question of compensating the planters should be
 considered after, and not before, emancipation. The
 alteration he had rejected was consequently proposed
@@ -9654,7 +9413,6 @@ satisfactorily in Trinidad.[382]
 [Footnote 382: Hansard (1832), xiii. 1173; xiv. 1106.]
 
 The demolition of Baptist chapels in Jamaica was
------File: 236.png---------------------------------------------------------
 now to have a repercussion in this country which cannot
 have been foreseen by the Colonial Church Union when
 it began its activities by destroying "that pestilential
@@ -9693,7 +9451,6 @@ on the powder-magazine."[383]
 
 [Footnote 383: Hinton, <i>Memoir of William Knibb</i>, pp. 137-52, 194; Richard,
 <i>Memoirs of Joseph Sturge</i>, 1864, p. 100.]
------File: 237.png---------------------------------------------------------
 
 With the passing of the Reform Bill, which received
 the royal assent on June 7, 1832, Ministers were exposed
@@ -9734,7 +9491,6 @@ last named April 23.[384]
 [Footnote 384: <i>Memoirs of Buxton</i>, pp. 302-9.]
 
 A glimpse of official life behind the scenes will enable
------File: 238.png---------------------------------------------------------
 us to understand the reluctance of the Government to
 promise a measure of emancipation and especially to
 fix a date for its introduction. Lord Goderich at the
@@ -9772,7 +9528,6 @@ in full, were sent to Canning; cram, cram, cram, and on
 Tuesday night <i>evolabat oratio</i>." Literary enthusiasm
 coexisted in Taylor with both an aptitude and an
 appetite for business, and he ascribed to these qualities
------File: 239.png---------------------------------------------------------
 "a measure of authority which was probably never
 before exercised by so young a man in a position so
 subordinate." His superiors are said to have submitted
@@ -9811,7 +9566,6 @@ subsistence without working for wages. Taylor mistrusted
 the efficacy of this tax and so also did Stephen.
 Believing that free labour might be substituted for
 slavery in the new colonies where wages were high, he
------File: 240.png---------------------------------------------------------
 doubted whether it would be obtained in Jamaica, and
 feared that, if this plan did not answer, the negroes
 would relapse into barbarism. Goderich consented to
@@ -9854,7 +9608,6 @@ their "usurped functions" and reducing them to their
 Fitzjames Stephen</i>, 1895, pp. 32-48; <i>Greville Memoirs</i>, ii. 348, 360, 366;
 <i>Diary of Thomas Raikes</i>, ed. 1858, i. 98, 106; Hansard (1833), xx. 510,
 516; (1837-8), xlii. 262.]
------File: 241.png---------------------------------------------------------
 
 These changes were rather disquieting to the Abolitionist
 leaders;[386] but they had good ground for confidence
@@ -9887,7 +9640,6 @@ to Parliament, and the persons who had signed
 them during this session were estimated at nearly a
 million and a half. On April 18 a meeting of delegates
 from the various local societies was convened in London.
------File: 242.png---------------------------------------------------------
 The chief difficulty with these zealous Abolitionists was
 to get them to recognise the justice or at least the
 necessity of compensation for the planters; but some
@@ -9933,7 +9685,6 @@ palmy days of the slave trade" they had been equally
 embarrassed, being then as now the victims of their own
 over-production of sugar, which deprived them of their
 monopoly of the home market by forcing them to sell
------File: 243.png---------------------------------------------------------
 their produce at the price which could be obtained for
 it abroad. But he insisted that even if they were right
 in their diagnosis it was too late now to think of stopping
@@ -9970,7 +9721,6 @@ communicated to the West Indian leaders on the previous
 Thursday; and the newspapers had published much
 fuller accounts[389] than the meagre "outline" now submitted
 to the House. Slavery as a legal status was to
------File: 244.png---------------------------------------------------------
 be abolished; and the negroes would thus be released
 from all the disabilities imposed upon them as slaves
 by the colonial legislatures. In other words the slave
@@ -10012,7 +9762,6 @@ in five resolutions.[390]
 May 15, 1833.]
 
 [Footnote 390: Hansard (1833), xvii. 1193-1231.]
------File: 245.png---------------------------------------------------------
 
 Such was the scheme which the Cabinet had preferred
 to the plan of immediate emancipation devised
@@ -10046,7 +9795,6 @@ if coercion failed, there could be no other motive. Stanley
 had said that the negro would be at least as well off as
 an agricultural labourer in England who in return for
 a bare subsistence had contracted to work for some
------File: 246.png---------------------------------------------------------
 particular employer; but the negro in Jamaica raised
 his own food, and the supplies he received from his master--salted
 herrings, clothing, and medical attendance--were
@@ -10094,7 +9842,6 @@ See Jeremie, p. 92.]
 
 Several members were as anxious as Howick to be
 heard in reply to Stanley's speech; but Peel urged that
------File: 247.png---------------------------------------------------------
 full time should be allowed for inquiry and deliberation;
 and, in deference to what he called "the unspeakable
 importance of this subject," the debate was adjourned
@@ -10135,7 +9882,6 @@ foreign assistance." He then tried to answer Stanley's
 indictment of the colonial legislatures for not responding
 to Canning's appeal for the amelioration of slavery, and
 showed how incorrigible was the West Indian mind on
------File: 248.png---------------------------------------------------------
 this question by his mode of justifying the failure to
 prohibit the separation of families. If the sale of one
 slave would be enough to discharge a debt, "would it
@@ -10175,7 +9921,6 @@ Stanley announced that in deference to this twofold
 objection the Government had resolved to convert the
 loan into a gift, but that, in order to stimulate the industry
 of the negroes, they would be entitled individually
------File: 249.png---------------------------------------------------------
 to purchase their release. This offer did not satisfy
 the West Indians, four of whom in their private
 capacity had suggested a loan of forty-four millions;
@@ -10214,7 +9959,6 @@ planters, "they should implore Parliament" to give
 them in addition the loan of ten millions.[396]
 
 [Footnote 396: Hansard (1833), xviii. 137, 139, 140, 322, 324, 358, 549, 582, 586.]
------File: 250.png---------------------------------------------------------
 
 The question of compensation could not be thus
 disposed of without affecting that of the apprenticeship
@@ -10257,7 +10001,6 @@ were adopted.[398]
 [Footnote 398: <i>Journals of the Commons</i>, June 12.]
 
 The House was now to proceed from an enunciation of
------File: 251.png---------------------------------------------------------
 principles to legislation; and Stanley who had hitherto
 been able to dispense with Stephen--probably because
 an outline of the measure had previously been prepared[399]--could
@@ -10298,7 +10041,6 @@ The apprentice could at any time be released by his
 master and could compel his discharge by purchasing
 it at a valuation; but on the other hand--and this was
 one of the Lords' amendments--the local authorities
------File: 252.png---------------------------------------------------------
 were empowered to exact compensation for "wilful
 absence" by making him work overtime or for any
 period less than seven years after the expiry of his indentures.
@@ -10340,7 +10082,6 @@ xviii. 1191.]
 
 Time was needed to show the effect of this measure
 on the slaves; but one can see at a glance that it was a
------File: 253.png---------------------------------------------------------
 better bargain for their owners than they had any right
 to expect. In 1823 there had been no question of the
 abolition of slavery but only of its gradual extinction;
@@ -10376,7 +10117,6 @@ their good-will.
 statement: "They begged that emancipation might be gradual; our
 impatience to clear our reputation refused to wait."--<i>The English in
 the West Indies</i>, p. 332.]
------File: 254.png---------------------------------------------------------
 
 
 
@@ -10415,7 +10155,6 @@ of their masters that they could be seized and advertised
 as runaways and were liable to be bought and sold. And
 this so-called abolition of slavery was to be accomplished
 under conditions unpleasantly reminiscent of those which
------File: 255.png---------------------------------------------------------
 had been prescribed formerly for its amelioration. In
 1823 the colonial legislatures had been called upon to
 improve the condition of the slaves on lines which had
@@ -10455,7 +10194,6 @@ one of the colonies had already declared in favour of the
 plan thus sanctioned but neither expected nor advised.
 We have seen that the planters of Antigua were disposed
 rather to vaunt than to sustain the good reputation of
------File: 256.png---------------------------------------------------------
 their predecessors as slave-owners;[406] but on this occasion
 they displayed a courage, wisdom and liberality which
 eclipsed all their previous records. On October 3 Sir
@@ -10490,7 +10228,6 @@ the evening; and, according to the Superintendent of
 Police, who was "nearly related" to his "labouring
 friends" and had given them excellent advice, there had
 never been "such universal reverence and unbiassed (?)
------File: 257.png---------------------------------------------------------
 holiness." Saturday was given up to festivity, and for
 this the negroes "had provided themselves out of their
 own means with new apparel from top to toe and enough
@@ -10534,7 +10271,6 @@ to be idle. When the sugar harvest began, there
 was naturally great alarm; and matters were made worse
 by the disunion and nervousness of employers who offered
 so many different rates and methods of payment that
------File: 258.png---------------------------------------------------------
 the Superintendent of Police could not spare time for
 "the collection of the various plans that are in existence."
 The crop, though smaller than the last, took as
@@ -10574,7 +10310,6 @@ of Antigua appear to have taken this scheme as
 their model when in December 1834 they passed their
 Labourers' Contract Act; and it was "with great surprise
 and chagrin" that they heard of its disallowance
------File: 259.png---------------------------------------------------------
 as inconsistent with complete emancipation. A feeling
 prevailed that they were "in disgrace at the Colonial
 Office in consequence of their rejection of the apprenticeship."
@@ -10616,7 +10351,6 @@ so entire." He himself was thanked for an allusion in
 his speech to the kind treatment of the slaves--"the
 greater part of whom, as your Excellency remarks, have
 been fostered under the immediate eye of their owners
------File: 260.png---------------------------------------------------------
 and have formed a part of their respective families";
 and "the judicious and liberal spirit" shown by Parliament
 was gratefully acknowledged. In closing the
@@ -10656,7 +10390,6 @@ this opinion that Lord Romney and one or two other
 proprietors had announced their intention to dispense
 with the apprenticeship. Nixon was justifiably alarmed.
 St. Christopher, unlike most of the colonies, had had a
------File: 261.png---------------------------------------------------------
 police force; but the Act for its maintenance had been
 allowed to expire at the end of 1831. The militia was
 "worse than can be expressed for want of arms and
@@ -10696,7 +10429,6 @@ scheme for the abolition of slavery; and the
 prompt assent of this important legislature was warmly
 acknowledged. At the end of November 1833, before
 the Bill had actually passed, Lord Mulgrave assured
------File: 262.png---------------------------------------------------------
 the Colonial Office that it adopted the principles of the
 Imperial Act almost <i>verbatim</i>; and the measure was
 welcomed and confirmed in spite of defects which, though
@@ -10736,7 +10468,6 @@ confirmation was referred to the Cabinet.]
 
 The attitude of the various colonies towards the
 abolition of slavery was determined to a great extent
------File: 263.png---------------------------------------------------------
 by what they were to receive in the allotment of compensation.
 This depended on "a ratio compounded of
 the amount of exports and the number of slaves," that
@@ -10765,7 +10496,6 @@ Assembly constituted themselves a commission of police;
 and the Council showed their ill-humour by refusing
 to make the first of August a holiday. Even this
 deprivation, unknown elsewhere, did not upset the
------File: 264.png---------------------------------------------------------
 equanimity of the negroes, who went to their usual
 occupations "with obedience and cheerfulness." Perfect
 tranquillity was reported on August 26, and it continued
@@ -10818,7 +10548,6 @@ but the Governor of the former colony, Sir James
 Carmichael Smyth, commented on the readiness of
 masters to call that insubordination which any one not
 in the habit of commanding slaves would hardly have
------File: 265.png---------------------------------------------------------
 noticed; and Sir Dudley Hill wrote from St. Lucia that,
 though everything was tranquil, yet "reports of general
 insubordination, nay even of rebellion," were pouring
@@ -10856,7 +10585,6 @@ previous year; and there was another expectation even
 more significant--that corporal punishment "will almost
 entirely cease." Honduras adopted the apprenticeship
 in a form suitable to its highly anomalous constitution;
------File: 266.png---------------------------------------------------------
 and the Superintendent wrote on October 22, 1834,
 "Nothing can work better."
 
@@ -10894,7 +10622,6 @@ excuse their absence to the negroes, were naturally disappointed
 and alarmed. In exercising their own right
 of nomination they availed themselves, with one exception,
 of Stanley's permission and did not hesitate
------File: 267.png---------------------------------------------------------
 to include persons "possessing apprentice property."
 In Jamaica Lord Mulgrave took care not to appoint
 planters; and Lord Sligo, in writing for instructions at
@@ -10936,7 +10663,6 @@ which, if it did not directly benefit the apprentice, would
 at least avoid the danger of exasperating his master.
 The Marquis of Sligo chose the former course and did
 so because he thought it the wiser as well as the more
------File: 268.png---------------------------------------------------------
 humane. Himself the proprietor of large estates, he
 felt, and was never tired of pointing out in his circulars
 and despatches, that the planters could secure themselves,
@@ -10977,7 +10703,6 @@ subsistence of his apprentice, he was required by the
 Jamaica Abolition Act to allow him four and a half
 hours for the cultivation of his provision ground; and
 the question arose whether the labourer should work
------File: 269.png---------------------------------------------------------
 for his master eight hours a day for four days in the week
 and half an hour longer on the fifth day or nine hours
 a day and only four and a half days a week. A whole
@@ -11015,7 +10740,6 @@ all day. Accordingly in a proclamation to "the newly
 made apprentices" he not only told them that they
 must take their four and a half hours as they were given
 but said, "I recommend to your masters to settle that
------File: 270.png---------------------------------------------------------
 you should work eight hours a day each Monday, Tuesday,
 Wednesday and Thursday and eight and a half hours
 each Friday." Yet at the same time he issued a circular
@@ -11054,7 +10778,6 @@ on the one hand and of the local legislature on the
 other; and, however inevitable may have been the causes
 which have compelled the Ministers of the Crown or
 the governors of the island to provoke this unfortunate
------File: 271.png---------------------------------------------------------
 contrast, it is obviously pregnant with many great evils.
 The interest of all parties demands the growth and
 encouragement of mutual confidence." In conclusion it
@@ -11091,7 +10814,6 @@ being a remedial measure, must be liberally construed,
 and that the allowances in question were in the same
 category as slavery itself, which was contrary to the
 common law and depended for its validity on custom.[417]
------File: 272.png---------------------------------------------------------
 In spite of this decision, many of the planters continued
 to withhold the allowances or granted them only as a
 substitute for wages; and they had no difficulty in
@@ -11135,7 +10857,6 @@ forty and a half hours weekly, he could get as many
 more as he wished for wages. And a proprietor, who
 had lately become resident, when asked if he got a
 reasonable amount of labour, said, "Most decidedly
------File: 273.png---------------------------------------------------------
 so." His apprentices acquitted themselves "in a cheerful
 and ready way" and worked for wages on Friday
 and partially even on Saturday. One of the defects
@@ -11175,7 +10896,6 @@ in ready money, there would be no difficulty in
 getting as many as were required. This prediction was
 fulfilled; for the Governor was soon able to report
 that the quality of the sugar was "far superior" to what
------File: 274.png---------------------------------------------------------
 it had been under slavery, and that for every hour of
 labour more than double the quantity had been produced.
 These facts had not been easy to elicit, those
@@ -11216,7 +10936,6 @@ about the responsibility of the whites had given great
 offence--which was unfortunate, as the antagonism
 between the executive and the legislature was now
 approaching a crisis. It has been mentioned that the
------File: 275.png---------------------------------------------------------
 Jamaica Abolition Act, though far from satisfactory,
 had been accepted by the Home Government as qualifying
 for compensation on the understanding that its
@@ -11254,7 +10973,6 @@ series of measures for the relief or protection of the
 negroes which he had recommended but of which no
 notice had been taken. The Assembly met only to
 record their disappointment that the Governor had not
------File: 276.png---------------------------------------------------------
 shown his "concern for the public welfare" by acknowledging
 his error; and on February 5, as they still refused
 to do business, the session was closed.
@@ -11295,7 +11013,6 @@ his three years in Barbados. Sir Lionel took up his
 duties there on April 27, 1833. The Assembly distrusted
 the arrangement by which he had been made independent
 of their financial control;[423] and he did not
------File: 277.png---------------------------------------------------------
 remove their suspicion by suggesting in his first address
 that the free blacks and mulattos, who in 1831 had been
 legally enfranchised, should be given commissions in
@@ -11331,9 +11048,8 @@ but in August they gave way completely both on this
 question and that of the police; and henceforth their
 relations with the Governor became more and more
 cordial. When Smith left Barbados about a year later,
-his popularity with the negroes had given place to execra-*
------File: 278.png---------------------------------------------------------
-*tion; but the Assembly declared that "for a considerable
+his popularity with the negroes had given place to execration;
+but the Assembly declared that "for a considerable
 time" he had possessed their entire confidence and
 had gained it by "a determined resolution to promote
 and enforce among our labouring classes that industry
@@ -11378,7 +11094,6 @@ contracts; but Smith sent it to the Special Magistrates
 with instructions to hang it up in their offices; and
 it was avowedly intended to prevent "diversity of
 practice" in their administration of the law. In other
------File: 279.png---------------------------------------------------------
 words, it was to be used as a standard for punishing
 idleness. Smith had satisfied himself on rather strange
 testimony--that of "several very old black overseers"--that
@@ -11419,7 +11134,6 @@ of Parliament for the abolition of slavery; and, after
 referring to the "unfortunate feelings" which had impeded
 the completion of that work, he said that he would
 propose "some suggestions of practical improvement
------File: 280.png---------------------------------------------------------
 likely to put down complaints and restore confidence and
 goodwill between proprietors and labourers." This must
 have been gratifying to his hearers; but they had less
@@ -11458,7 +11172,6 @@ into his conduct, and removed him on receiving their
 report, though all they could allege against him was
 that he had stated "his view of the law in place of conciliating
 and restoring confidence" and--a still more
------File: 281.png---------------------------------------------------------
 extraordinary accusation--had "administered the Abolition
 Law in the spirit of the English Abolition Act."[429]
 
@@ -11498,7 +11211,6 @@ of Palmer for fostering insubordination. Owing to the
 great extent of Jamaica and the variety of its climate and
 soil, he had not been able to conciliate his opponents by
 introducing the uniform scale of labour which was so
------File: 282.png---------------------------------------------------------
 popular with the planters of Barbados, though parochial
 scales were prepared and were said at one time to be
 "in a course of consolidation."[430] That the hours of
@@ -11540,7 +11252,6 @@ the negroes had worked fifty-four hours a week, and now
 they were restricted to forty-five. Sir J. Carmichael
 Smyth was anxious that this relief should not be distributed
 but given at one time--a boon not only more
------File: 283.png---------------------------------------------------------
 valuable in itself but essential to the abolition of the
 Sunday market which, though it had long been illegal,
 he could not prohibit, as even the missionaries admitted,
@@ -11576,7 +11287,6 @@ medals to deserving managers and doctors. He was
 never tired of extolling "the good conduct, industry
 and subordination of the labourers"; but he believed
 that the apprenticeship was working well, not only for
------File: 284.png---------------------------------------------------------
 their masters, as shown by a great rise in the value of
 land and exports, but for themselves. Indeed he pronounced
 it to be a "complete and triumphant success"
@@ -11623,7 +11333,6 @@ cited. See p. 270.]
 
 It will readily be believed that the progress of events
 in our West Indian colonies was watched with keen
------File: 285.png---------------------------------------------------------
 anxiety and interest at home, and that the Abolitionists
 were elated by the fulfilment of expectations which even
 they had ventured but lately to entertain. Quite
@@ -11661,7 +11370,6 @@ with. We have seen that the only condition was that
 the slave-owners of a colony should not be admitted to
 compensation till the Abolition Act of their legislature
 had been approved by an Order in Council. Nothing
------File: 286.png---------------------------------------------------------
 was or could have been said about their conduct as
 individuals. Sir George Grey fully satisfied the House
 that reasonable care had been taken to secure good laws
@@ -11692,7 +11400,6 @@ it had then been allowed to expire and was now to be
 renewed by Parliament. This was a gross breach of
 faith; and Buxton's denunciation was not too strong:
 "Now when the money was hardly in their pockets,[436]
------File: 287.png---------------------------------------------------------
 when one would suppose that they had hardly recovered
 from their amazement at their good fortune in getting
 £20,000,000 for that which in itself was not a loss but a
@@ -11748,7 +11455,6 @@ satisfied with the working of the Jamaica Abolition Act,
 for they suggested various amendments: that the negro
 should be compensated for injury out of the fine imposed
 on his master; that his day's work should include the
------File: 288.png---------------------------------------------------------
 time spent in coming and going; that the usual allowances
 and indulgences should be secured to him and the
 distribution of his hours of labour throughout the week
@@ -11788,9 +11494,8 @@ on the reports made to them by the Special Magistrates;
 and Beaumont devoted most of his evidence to impeaching
 the reliability of these returns. It was natural
 that such an attack should be made; for the Special
-Commission, conferred with the express object of main-*
------File: 289.png---------------------------------------------------------
-*taining the due proportions of compulsion and freedom,
+Commission, conferred with the express object of maintaining
+the due proportions of compulsion and freedom,
 was the crux of the apprenticeship--"the great hinge
 on which it all turns"; and the impartiality of its
 holders could not fail to be impugned. There were no
@@ -11829,7 +11534,6 @@ than to their masters, who are often severely censured;
 and it was pointed out in the <i>Edinburgh Review</i> that
 most of them, far from having the colourless character
 attributed to them by Beaumont, are remarkable "for
------File: 290.png---------------------------------------------------------
 the distinct impress which they bear of the temper and
 spirit in which they are written." Magistrates reputed
 to favour the negroes seem to have been as numerous as
@@ -11872,7 +11576,6 @@ Jamaica in 1850, and must have conversed with many who had known
 the Special Magistrates, says that "in the great majority of cases they
 faithfully and conscientiously discharged the duties entrusted to them."--<i>History</i>,
 p. 308.]
------File: 291.png---------------------------------------------------------
 
 It is a fact very creditable to the Special Magistrates
 that after the first few months they resorted less and
@@ -11912,7 +11615,6 @@ was expressed that steps would be taken to prevent it
 in future. But it was not so easy to touch the conscience
 of Jamaica. At this very time Sligo was writing to the
 Colonial Office: "The extent to which the flogging of
------File: 292.png---------------------------------------------------------
 women has been carried in St. Ann's parish without my
 knowledge exceeds far all calculation." The supervisor
 of the workhouse had pleaded ignorance, and "I understand
@@ -11951,7 +11653,6 @@ of the souls and bodies of men"; and, much as they
 condemned these two things severally, they condemned
 them still more in conjunction, believing that, if abolition
 <i>could</i> be said to involve compensation, it ought at least
------File: 293.png---------------------------------------------------------
 to be immediate and complete. Sturge was the foremost
 of the extremists, their able but not too scrupulous
 leader; for a resolution reflecting on Buxton and published
@@ -11985,7 +11686,6 @@ go to the West Indies and study the question for
 himself. He sailed on October 17 with three companions,
 Harvey, Lloyd and Scoble--all Quakers except the last,
 who had been one of the paid lecturers of the Agency
------File: 294.png---------------------------------------------------------
 Committee. Lloyd and Scoble went, as we have seen,
 to British Guiana, whilst Sturge and Harvey devoted
 most of their attention to Antigua and Jamaica. They
@@ -12032,7 +11732,6 @@ reverend editor did not scruple to say that "the tale of
 Williams is the tale of near eight hundred thousand of
 our fellow-subjects," and that the apprentices were
 suffering "cruelties unheard of, unthought of, in the
------File: 295.png---------------------------------------------------------
 worst days of slavery." A copy of the pamphlet as
 soon as it appeared was sent out by the Colonial Office
 to Jamaica. Sir Lionel Smith instituted an inquiry;
@@ -12071,7 +11770,6 @@ did not believe that there were a hundred men in either
 House who would vote for their appointment.[448] This
 advice, good or bad, had no effect on the delegates, who
 set up a Central Negro Emancipation Committee and
------File: 296.png---------------------------------------------------------
 presented a memorial to the Government in which it
 was said that "the apprenticeship system, like all other
 modifications of crime, has demonstrated the absolute
@@ -12113,7 +11811,6 @@ in Parliament. He had the story of this boy from
 his own lips on February 25, almost six weeks before he
 left Jamaica; but instead of communicating it to the
 Governor, who had invited his confidence, he kept it
------File: 297.png---------------------------------------------------------
 undivulged, if not quite unverified, for publication in
 England. The alleged facts would have been all the
 more convincing had they been officially confirmed;
@@ -12153,7 +11850,6 @@ to Lord Glenelg."]
 
 There were gaols in Jamaica and there were workhouses
 or houses of correction. Apprentices who had
------File: 298.png---------------------------------------------------------
 been apprehended as suspected runaways or had been
 sentenced to punishment were always sent to the latter,
 and whereas the keeper of a gaol might be summarily
@@ -12186,7 +11882,6 @@ you throw water on the steps"; their cries could be
 heard a mile away; and, what with the flogging and
 being "mashed up with the mill," they had to go down
 to the sea-shore--this was at St. Ann's Bay--to wash
------File: 299.png---------------------------------------------------------
 off the blood. Lord Sligo tells us in his pamphlet that
 the Assembly would never do anything to stop the
 flogging of women, though the number of cases he discovered
@@ -12232,7 +11927,6 @@ yet it is not slavery and it must issue in freedom."
 But in July 1837 he wrote to Sturge, "Leave no plan
 untried to get this abominable system down in 1838";
 and in a subsequent letter he said that, if he were not so
------File: 300.png---------------------------------------------------------
 deeply in debt, he "would come home and have another
 hit at the monster."[453]
 
@@ -12272,7 +11966,6 @@ if two years after complete emancipation he should not
 be able to show losses equal to the sum he had received.
 Brougham admitted that the abolition of the whip for
 driving and its use as a punishment only under judicial
------File: 301.png---------------------------------------------------------
 command were of "immense benefit" to the negro;
 but he maintained and sought to prove that in no other
 respect had his condition been improved; and he concluded
@@ -12310,9 +12003,8 @@ seen that on three-fourths of the properties visited by
 the Special Magistrates there were no complaints. None
 of these magistrates was of higher character than
 Daughtrey, whose bias, if he had any, may be assumed
-from the fact that he was suspected of being in correspond-*
------File: 302.png---------------------------------------------------------
-*ence with the Anti-Slavery Society. In July 1837 he
+from the fact that he was suspected of being in correspondence
+with the Anti-Slavery Society. In July 1837 he
 wrote thus: "Of the gradual improvement of the people
 under the present system no doubt can exist. I know
 no intelligent person, with opportunities of forming an
@@ -12353,7 +12045,6 @@ of the Committee and ever since. He referred to
 Sir Lionel's despatch of the previous November which
 has been already quoted--"I have no hope left that
 they will correct the evils I exposed," and concluded
------File: 303.png---------------------------------------------------------
 by insisting that the interposition of Parliament could
 no longer be delayed. The Duke of Wellington, who
 had always tried to excuse the colonial legislatures for
@@ -12395,7 +12086,6 @@ that on March 14, at a meeting in Exeter Hall of which
 he was chairman, "the bare attempt to mention the
 Government Slavery Bill was met with tremendous, I
 will not say dissatisfaction, but abuse and abhorrence."
------File: 304.png---------------------------------------------------------
 He declared that the agitation was the most general,
 the loudest and most determined he had ever known
 and referred to "thousands of petitions signed by
@@ -12436,7 +12126,6 @@ all the worst abuses, especially those detailed by Williams,
 and assuming that they were the common lot of the
 apprentices; but his speech was fairness and moderation
 as compared with that of his seconder, who ventured
------File: 305.png---------------------------------------------------------
 to denounce the condition of British Guiana under that
 excellent Governor, Sir J. Carmichael Smyth, the news
 of whose death had not yet been received. Mr. Pease
@@ -12476,7 +12165,6 @@ suppressed."[461]
 
 The second night's debate was remarkable for the
 opportunity it afforded to a rising young statesman.
------File: 306.png---------------------------------------------------------
 William Ewart Gladstone--his brother Thomas was also
 a member of Parliament--had made what was practically
 his maiden speech in 1833, when he replied with great
@@ -12513,7 +12201,6 @@ laid at your own doors the responsibility if legal abuses
 and defects have not been removed."[462] This might be
 a good argument for Glenelg's Bill which had now reached
 the Commons; but it left Jamaica in the position of
------File: 307.png---------------------------------------------------------
 refusing to protect its negroes from cruelty and oppression
 and protesting violently when that duty was undertaken
 by Parliament.
@@ -12560,7 +12247,6 @@ than made good.]
 
 Sir George Grey had met Strickland's motion by
 moving as an amendment the Order of the Day for the
------File: 308.png---------------------------------------------------------
 second reading of Glenelg's Bill; and the amendment
 was carried by 269 votes to 205.
 
@@ -12601,7 +12287,6 @@ to manœuvre for position. On Thursday the 24th
 Wilmot was asked by Lord John Russell whether he
 meant to take any step in furtherance of the resolution
 he had carried, and replied that he would like in the
------File: 309.png---------------------------------------------------------
 first place to know whether the Government proposed to
 give effect to the resolution or to rescind it. Russell's
 answer was that, as Strickland's resolution on the same
@@ -12641,7 +12326,6 @@ its own mind on this subject, the planters at least had
 to make up theirs. The question of universal or partial
 emancipation was now being considered throughout the
 West Indies--in some cases it had even been decided;
------File: 310.png---------------------------------------------------------
 and the merits or demerits of the apprenticeship, which
 engrossed so much attention at home, were not the
 determining factor. Whether that system had succeeded
@@ -12679,7 +12363,6 @@ This decision upset a Classification Act in
 Tobago--and possibly in other colonies--which had been
 confirmed and proclaimed. In addition to the risk of
 defying Exeter Hall, the planters had now to reckon
------File: 311.png---------------------------------------------------------
 with the loss of their mechanics; they had either to
 give up the apprenticeship or to continue it as amended
 by the British Parliament; and it is not surprising that
@@ -12717,7 +12400,6 @@ statement was made in a joint letter of the Baptist
 pastors to the secretary of the mission in England; and
 Knibb wrote, a few days later, that he himself was to be
 the first victim.[468] There may have been some truth in
------File: 312.png---------------------------------------------------------
 this story, wild as it seems; for on May 17 Sir Lionel
 Smith wrote confidentially to Glenelg: "Many there
 are in the island who would be delighted to get up an
@@ -12759,7 +12441,6 @@ as illegal and unconstitutional, and declared that in the
 success of their legislation they did not "dread a comparison
 with the Commons of England." In Jamaica
 there were no armed opponents of tithes, no rick-burners,
------File: 313.png---------------------------------------------------------
 no strikers trying to raise wages by outrage and murder,
 no Burke-and-Hare atrocities, no Corn Laws for the
 benefit of the rich or prisons called workhouses for the
@@ -12800,7 +12481,6 @@ introduced.
 We have seen that Jamaica, having much waste
 land capable of cultivation, was one of the colonies in
 which emancipation, if not delicately handled, might be
------File: 314.png---------------------------------------------------------
 detrimental to the planter, and that in Goderich's scheme,
 in order to make it difficult for the negro to maintain
 himself without working for wages, it had been proposed
@@ -12840,7 +12520,6 @@ Many of the negroes had recently bought up the
 remainder of their apprenticeship at a high and even
 exorbitant price. They now found themselves no better
 off than those who had paid nothing; and to this
------File: 315.png---------------------------------------------------------
 grievance was added the avarice of planters who, highly
 as they had rated the services of their apprentices, were
 now trying to engage them at a low rate of wages. The
@@ -12876,7 +12555,6 @@ that he had an offer of £10,000 from a friend in England
 which, if necessary, should be used to buy land on which
 they could settle.[472] In the same month the Governor
 intervened in a manner more amiable than discreet.
------File: 316.png---------------------------------------------------------
 Addressing the apprentices at Morant Bay, he advised
 them not to allow their wives to do "heavy field-work";
 and, according to the planters, this was taken to mean
@@ -12921,7 +12599,6 @@ Smith addressed 7000 negroes and 2000 children who had
 walked in procession through the streets, carrying
 banners in his honour and in that of Queen Victoria,
 Lords Mulgrave, Sligo and Brougham, and Joseph Sturge.
------File: 317.png---------------------------------------------------------
 They looked radiantly happy, but are said to have moved
 "with the solemnity of a funeral"; and, if this staid
 demeanour gave way later, it was only where a missionary
@@ -12961,7 +12638,6 @@ but we have seen that the planters in that colony were
 prejudiced by the fact that they had paid 2<i>s.</i> a day for
 extra labour during the preceding harvest, and in Jamaica
 from this point of view the situation was much worse.
------File: 318.png---------------------------------------------------------
 For some time before the end of the apprenticeship the
 negroes had been paid at the rate of 2<i>s.</i> 6<i>d.</i> to 3<i>s.</i> 4<i>d.</i> a
 day for their half-Friday and Saturday, and the usual
@@ -13000,7 +12676,6 @@ menaces had any serious intention of carrying them out,
 for the number actually ejected seems to have been
 small; but more than enough had been done to endanger
 the future manning of estates. In November Knibb
------File: 319.png---------------------------------------------------------
 managed to secure ground for the building of a village
 which was to be called Birmingham; and this was the
 first of the negro settlements which in four years had
@@ -13043,7 +12718,6 @@ the first of August.
 overrated by some of the negroes, who believed that he had ordered the
 police to apprehend and flog any of them who were found working for
 less than 2<i>s.</i> 6<i>d.</i> a day!]
------File: 320.png---------------------------------------------------------
 
 The publication of this opinion on or about the 29th
 upset the industrial situation just as it was beginning
@@ -13080,7 +12754,6 @@ who had consented to work for a shilling a day were not
 exempt; and the Governor wrote on September 24 that
 he had many complaints of labourers credited with 5<i>s.</i>
 a week in wages who were charged 8<i>s.</i> for rent--a demand
------File: 321.png---------------------------------------------------------
 which was establishing a new slavery of debt. Moreover,
 the wages were often neither paid nor recoverable
 at law. In the parish of St. James the three Stipendiaries
@@ -13123,7 +12796,6 @@ common rights has been all but universal."[479]
 [Footnote 479: <i>P.P.</i>, 1839, vol. xxxv.]
 
 If a conciliatory disposition was so rare among the
------File: 322.png---------------------------------------------------------
 planters, it was not likely to be conspicuous in what
 Knibb irreverently called "the pandemonium at Spanish
 Town," especially as Parliament had recently passed
@@ -13159,7 +12831,6 @@ to exist for any purpose useful to the people whom they
 represent"; and that they would "best consult their
 own honour, the rights of their constituents and the
 peace and well-being of the colony" by refusing to
------File: 323.png---------------------------------------------------------
 legislate, except so far as necessary to secure the public
 credit, until the Queen should make known whether
 they were to recover their right of self-government or
@@ -13204,7 +12875,6 @@ and the Government majority was reduced to
 five. Melbourne resigned in May 1839, but in four days
 was again in office; and his new plan, defective enough
 at best, was so mutilated by the Lords that the Assembly
------File: 324.png---------------------------------------------------------
 continued, unchecked and unimproved, till, after the
 negro revolt of 1865, it voluntarily abdicated its powers.
 
@@ -13247,7 +12917,6 @@ popular branch of the legislature now is, <i>no governor
 will be permitted to do justice to the negro population</i>."[484]
 
 [Footnote 484: Letter to Sturge.--<i>Memoirs</i>, p. 184.]
------File: 325.png---------------------------------------------------------
 
 We have seen that when Sir Lionel Smith entered
 on his duties in Jamaica he blamed his predecessor for
@@ -13284,7 +12953,6 @@ Town; and it is impossible to read this affecting narrative
 without participating in the emotion which the Ex-Governor,
 overpowered by a demonstration "altogether
 without a parallel," was unable to restrain.
------File: 326.png---------------------------------------------------------
 
 
 
@@ -13402,7 +13070,6 @@ Columbus, Christopher, 34
 
 Coleridge, Bishop, 148
 */
------File: 327.png---------------------------------------------------------
 
 /*
 Coleridge, H. N., 39 note, 105 note, 110 note
@@ -13563,7 +13230,6 @@ Jamaica, 7, 26 note, 27, 44, 56-61, 98-103, 133-36, 147, 159-61, 166-68, 172-74,
 
 Jeffreys, Lord, 145
 */
------File: 328.png---------------------------------------------------------
 
 /*
 Jeremie, John, 53 note, 54 note, 203 note
@@ -13726,9 +13392,6 @@ Romney, Earl of, 4, 249
 Rose, Sir George, 111, 114
 
 Russell, Lord John, 297
-*/
------File: 329.png---------------------------------------------------------
-/*
 
 
 St. Bartholomew, 21, 33
